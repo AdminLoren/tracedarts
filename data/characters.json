@@ -1828,42 +1828,187 @@
   {
     "id": "S9",
     "code": "xch",
+    "gen": 0,
     "name": "X",
-    "comingSoon": true,
-    "comingSoonGroup": "Seniors",
-    "color": "#FFFFFF"
+    "nickname": "NOT REGISTERED YET",
+    "bio": "NOT REGISTERED YET",
+    "birthdate": "NOT REGISTERED YET",
+    "occupation": "NOT REGISTERED YET",
+    "cherishes": [
+      "NOT REGISTERED YET"
+    ],
+    "dislikes": [
+      "NOT REGISTERED YET"
+    ],
+    "abilities": [
+      {
+        "name": "NOT REGISTERED YET",
+        "desc": "NOT REGISTERED YET"
+      }
+    ],
+    "color": "#FFFFFF",
+    "nameGradient": [
+      "#eceef3",
+      "#a3a8b5",
+      "#d3d6de"
+    ],
+    "bgm": {
+      "file": "bgm_xch.mp3",
+      "title": "NOT REGISTERED YET"
+    },
+    "quote": "NOT REGISTERED YET",
+    "heightScale": 1,
+    "nameAliases": [
+      "X"
+    ]
   },
   {
     "id": "S10",
     "code": "zer",
+    "gen": 0,
     "name": "Zero",
-    "comingSoon": true,
-    "comingSoonGroup": "Seniors",
-    "color": "#FFFFFF"
+    "nickname": "NOT REGISTERED YET",
+    "bio": "NOT REGISTERED YET",
+    "birthdate": "NOT REGISTERED YET",
+    "occupation": "NOT REGISTERED YET",
+    "cherishes": [
+      "NOT REGISTERED YET"
+    ],
+    "dislikes": [
+      "NOT REGISTERED YET"
+    ],
+    "abilities": [
+      {
+        "name": "NOT REGISTERED YET",
+        "desc": "NOT REGISTERED YET"
+      }
+    ],
+    "color": "#FFFFFF",
+    "nameGradient": [
+      "#eceef3",
+      "#a3a8b5",
+      "#d3d6de"
+    ],
+    "bgm": {
+      "file": "bgm_zer.mp3",
+      "title": "NOT REGISTERED YET"
+    },
+    "quote": "NOT REGISTERED YET",
+    "heightScale": 1,
+    "nameAliases": [
+      "Zero"
+    ]
   },
   {
     "id": "S11",
     "code": "axl",
+    "gen": 0,
     "name": "Axl",
-    "comingSoon": true,
-    "comingSoonGroup": "Seniors",
-    "color": "#FFFFFF"
+    "nickname": "NOT REGISTERED YET",
+    "bio": "NOT REGISTERED YET",
+    "birthdate": "NOT REGISTERED YET",
+    "occupation": "NOT REGISTERED YET",
+    "cherishes": [
+      "NOT REGISTERED YET"
+    ],
+    "dislikes": [
+      "NOT REGISTERED YET"
+    ],
+    "abilities": [
+      {
+        "name": "NOT REGISTERED YET",
+        "desc": "NOT REGISTERED YET"
+      }
+    ],
+    "color": "#FFFFFF",
+    "nameGradient": [
+      "#eceef3",
+      "#a3a8b5",
+      "#d3d6de"
+    ],
+    "bgm": {
+      "file": "bgm_axl.mp3",
+      "title": "NOT REGISTERED YET"
+    },
+    "quote": "NOT REGISTERED YET",
+    "heightScale": 1,
+    "nameAliases": [
+      "Axl"
+    ]
   },
   {
     "id": "S12",
     "code": "aly",
+    "gen": 0,
     "name": "Alia",
-    "comingSoon": true,
-    "comingSoonGroup": "Seniors",
-    "color": "#FFFFFF"
+    "nickname": "NOT REGISTERED YET",
+    "bio": "NOT REGISTERED YET",
+    "birthdate": "NOT REGISTERED YET",
+    "occupation": "NOT REGISTERED YET",
+    "cherishes": [
+      "NOT REGISTERED YET"
+    ],
+    "dislikes": [
+      "NOT REGISTERED YET"
+    ],
+    "abilities": [
+      {
+        "name": "NOT REGISTERED YET",
+        "desc": "NOT REGISTERED YET"
+      }
+    ],
+    "color": "#FFFFFF",
+    "nameGradient": [
+      "#eceef3",
+      "#a3a8b5",
+      "#d3d6de"
+    ],
+    "bgm": {
+      "file": "bgm_aly.mp3",
+      "title": "NOT REGISTERED YET"
+    },
+    "quote": "NOT REGISTERED YET",
+    "heightScale": 1,
+    "nameAliases": [
+      "Alia"
+    ]
   },
   {
     "id": "S13",
     "code": "iri",
+    "gen": 0,
     "name": "Iris",
-    "comingSoon": true,
-    "comingSoonGroup": "Seniors",
-    "color": "#FFFFFF"
+    "nickname": "NOT REGISTERED YET",
+    "bio": "NOT REGISTERED YET",
+    "birthdate": "NOT REGISTERED YET",
+    "occupation": "NOT REGISTERED YET",
+    "cherishes": [
+      "NOT REGISTERED YET"
+    ],
+    "dislikes": [
+      "NOT REGISTERED YET"
+    ],
+    "abilities": [
+      {
+        "name": "NOT REGISTERED YET",
+        "desc": "NOT REGISTERED YET"
+      }
+    ],
+    "color": "#FFFFFF",
+    "nameGradient": [
+      "#eceef3",
+      "#a3a8b5",
+      "#d3d6de"
+    ],
+    "bgm": {
+      "file": "bgm_iri.mp3",
+      "title": "NOT REGISTERED YET"
+    },
+    "quote": "NOT REGISTERED YET",
+    "heightScale": 1,
+    "nameAliases": [
+      "Iris"
+    ]
   },
   {
     "id": "S14",
