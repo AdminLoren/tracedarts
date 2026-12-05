@@ -13,7 +13,7 @@ COTA.lore = (function () {
   const BG_BY_GEN = {
     2: "assets/images/nijigasaki_bg.png",
     1: "assets/images/irregular_hunter_base_bg.png",
-    0: "assets/images/irregular_hunter_base_bg.png",
+    0: "assets/images/seniors_bg.png",
   };
 
   function luminance(r, g, b) {
@@ -329,7 +329,8 @@ COTA.lore = (function () {
       .join("");
 
     const bg = document.getElementById("lore-index-bg");
-    bg.style.backgroundImage = `url('${BG_BY_GEN[character.gen]}')`;
+    const bgFile = character.bg ? `assets/images/${character.bg}` : BG_BY_GEN[character.gen];
+    bg.style.backgroundImage = `url('${bgFile}')`;
     const overlay = document.getElementById("lore-index-color-overlay");
     overlay.style.setProperty("--overlay-color", character.color);
   }
