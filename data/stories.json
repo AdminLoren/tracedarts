@@ -1130,7 +1130,7 @@
           },
           "music": {
             "file": "lore/alimeg_chapter2A.mp3",
-            "title": "alimeg Chapter 2 — Song A",
+            "title": "Uptown Springdale (Yo-kai Watch)",
             "cues": [
               {
                 "text": "Inside the Classroom",
@@ -1169,7 +1169,7 @@
                 "text": "After Class",
                 "action": "play",
                 "file": "lore/alimeg_chapter2B.mp3",
-                "title": "alimeg Chapter 2 — Song B",
+                "title": "Free Play (Mario Party 9)",
                 "fadeIn": 2,
                 "scene": {
                   "image": "assets/images/stories/alimeg/bg_chapter2D.jpg",
@@ -1200,14 +1200,14 @@
                 "text": "S-S-S-SETSUNA",
                 "action": "play",
                 "file": "lore/alimeg_chapter2C.mp3",
-                "title": "alimeg Chapter 2 — Song C",
+                "title": "Setsuna's Bond theme (LL! SIFAS)",
                 "fadeIn": 2
               },
               {
                 "text": "In the Nijigasaki Halls",
                 "action": "play",
                 "file": "lore/alimeg_chapter2D.mp3",
-                "title": "alimeg Chapter 2 — Song D",
+                "title": "Ghostly Galaxy (Super Mario Galaxy)",
                 "fadeIn": 2,
                 "scene": {
                   "image": "assets/images/stories/alimeg/bg_chapter2F.jpg",
@@ -1234,7 +1234,7 @@
                 "text": "The girl simply stared at her",
                 "action": "play",
                 "file": "lore/alimeg_chapter2E.mp3",
-                "title": "alimeg Chapter 2 — Song E",
+                "title": "Tip TV (Super Mario Galaxy 2)",
                 "fadeIn": 2
               },
               {
@@ -1246,7 +1246,7 @@
                 "text": "WHAT IF SHE'S A GHOST?!",
                 "action": "play",
                 "file": "lore/alimeg_chapter2F.mp3",
-                "title": "alimeg Chapter 2 — Song F",
+                "title": "Haunty Halls Galaxy (Super Mario Galaxy 2)",
                 "fadeIn": 2
               },
               {
@@ -1257,7 +1257,7 @@
                 "text": "pointed at the screen, her fear immediately forgotten",
                 "action": "play",
                 "file": "lore/alimeg_chapter2G.mp3",
-                "title": "alimeg Chapter 2 — Song G",
+                "title": "Observation Dome (Super Mario Galaxy)",
                 "fadeIn": 2
               },
               {
@@ -1269,7 +1269,7 @@
                 "text": "not very good at socializing",
                 "action": "play",
                 "file": "lore/alimeg_chapter2H.mp3",
-                "title": "alimeg Chapter 2 — Song H",
+                "title": "Rina's Bond theme (LL! SIFAS)",
                 "fadeIn": 2
               },
               {
