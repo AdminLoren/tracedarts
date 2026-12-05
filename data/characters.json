@@ -1592,23 +1592,34 @@
     "code": "sor",
     "gen": 0,
     "name": "Sora",
-    "nickname": "NOT REGISTERED YET",
-    "bio": "NOT REGISTERED YET",
-    "birthdate": "NOT REGISTERED YET",
-    "occupation": "NOT REGISTERED YET",
+    "nickname": "Sora Taichi",
+    "bio": "An immortal who has witnessed both sides of warfare—the side that loses and the side that suffers—Sora Taichi carries the heavy weight of centuries on his shoulders. Along his long path to redemption, he was forced to endure the loss of close friends and cherished landmarks, tragedies that often made his endless lifespan feel far more like a curse than a blessing. Even so, he eventually learned to let go of the past, choosing instead to live his life to the fullest and actively put good back into the world.\n\nToday, he works as a history teacher, channeling his lifetimes of hard-earned wisdom and firsthand experiences into guiding the next generation. However, spending enough time around his peers' chaotic children has firmly convinced him of one absolute truth: he is infinitely better off living the single life for all of eternity.",
+    "birthdate": "Unknown",
+    "occupation": "History Teacher",
     "cherishes": [
-      "NOT REGISTERED YET"
+      "Music Album Collection",
+      "Ayaka"
     ],
     "dislikes": [
-      "NOT REGISTERED YET"
+      "Children",
+      "Cheese"
     ],
     "abilities": [
       {
-        "name": "NOT REGISTERED YET",
-        "desc": "NOT REGISTERED YET"
+        "name": "Immortality & Regeneration",
+        "desc": "Sora is completely immortal and capable of rapidly healing from any injury he sustains, no matter how severe."
+      },
+      {
+        "name": "High Pain Tolerance",
+        "desc": "Having survived countless painful predicaments across the centuries, he has developed an extraordinary tolerance that lets him push through agony without flinching."
+      },
+      {
+        "name": "Hand-to-Hand Combat",
+        "desc": "Sora is a capable close-quarters fighter, possessing enough practical hand-to-hand combat skill to turn the tide and make a real difference in a scrap."
       }
     ],
     "color": "#FFFFFF",
+    "bg": "seniors_bg.png",
     "nameGradient": [
       "#eceef3",
       "#a3a8b5",
@@ -1622,30 +1633,41 @@
     "heightScale": 1,
     "nameAliases": [
       "Sora"
-    ]
+    ],
+    "pronoun": "he"
   },
   {
     "id": "S2",
     "code": "aya",
     "gen": 0,
     "name": "Ayaka",
-    "nickname": "NOT REGISTERED YET",
-    "bio": "NOT REGISTERED YET",
-    "birthdate": "NOT REGISTERED YET",
-    "occupation": "NOT REGISTERED YET",
+    "nickname": "Ayaka Shindou",
+    "bio": "A powerful, yet remarkably level-headed Youmu who prefers to live in peace rather than cause trouble, Ayaka Shindou operates as a Spirit World Warrior appraiser—evaluating and buying up Youmu stones from hunters—while running her own photo studio on the side. Beneath her calm, mature demeanor and sharp business sense lies the formidable strength of a high-ranking fox spirit.\n\nEventually, she settled down and started a family of her own, deeply enjoying her everyday life with them and watching all of her children grow up into fine, strong, and talented individuals. Because her children are half-Youmu and half-human—an unprecedented abnormality that had never existed before—Ayaka takes every extra precaution to shield their very existence from prying eyes.",
+    "birthdate": "May 4",
+    "occupation": "Spirit World Warrior Appraiser / Photo Studio Owner",
     "cherishes": [
-      "NOT REGISTERED YET"
+      "Macarons"
     ],
     "dislikes": [
-      "NOT REGISTERED YET"
+      "Dogs"
     ],
     "abilities": [
       {
-        "name": "NOT REGISTERED YET",
-        "desc": "NOT REGISTERED YET"
+        "name": "Fox Spirit Transformation",
+        "desc": "As a high-ranking fox Youmu, Ayaka can shed her human guise to assume a massive, powerful fox form capable of overwhelming physical combat."
+      },
+      {
+        "name": "Barrier & Seal Mastery",
+        "desc": "She is highly skilled in erecting potent spiritual barriers and suppression seals, capable of containing dangerous threats or shielding others from harm."
+      },
+      {
+        "name": "Youmu Stone Appraisal",
+        "desc": "Possessing a keen eye for spiritual energy, she can accurately assess the purity, origin, and value of any Youmu stone brought before her."
       }
     ],
     "color": "#FFFFFF",
+    "bg": "seniors_bg.png",
+    "franchiseLogo": "KyoukaiNoKanataLogo.webp",
     "nameGradient": [
       "#eceef3",
       "#a3a8b5",
@@ -1659,30 +1681,43 @@
     "heightScale": 1,
     "nameAliases": [
       "Ayaka"
-    ]
+    ],
+    "pronoun": "she"
   },
   {
     "id": "S3",
     "code": "col",
     "gen": 0,
     "name": "Colonel.EXE",
-    "nickname": "NOT REGISTERED YET",
-    "bio": "NOT REGISTERED YET",
-    "birthdate": "NOT REGISTERED YET",
-    "occupation": "NOT REGISTERED YET",
+    "nickname": "Colonel.EXE",
+    "bio": "A stoic, fiercely disciplined warrior who once served as the uncompromising commander of the NetForce military task force, Colonel.EXE built his reputation on tactical brilliance, strict duty, and unwavering loyalty. Carrying the literal organs of his late Net Operator, Baryl, within his physical vessel, he bridges the boundary between digital warrior and living flesh—a lasting tribute to the partner he fought alongside.\n\nNow retired from active duty, Colonel.EXE has found an entirely new purpose after getting married and raising a family of his own, consciously striving to become more \"human\" in order to fit in seamlessly with his loved ones. While the vast majority of his children look up to his legendary past and wish to grow up just like him, Kaneru makes sure to gently steer them toward discovering their own unique talents and forging their own paths.",
+    "birthdate": "Unknown",
+    "occupation": "Retired Military Commander / Family Man",
     "cherishes": [
-      "NOT REGISTERED YET"
+      "Worthy Comrades",
+      "Family"
     ],
     "dislikes": [
-      "NOT REGISTERED YET"
+      "Emotional Hesitation",
+      "Threats to Loved Ones"
     ],
     "abilities": [
       {
-        "name": "NOT REGISTERED YET",
-        "desc": "NOT REGISTERED YET"
+        "name": "Screen Divide",
+        "desc": "A signature swordsmanship technique where Colonel.EXE unleashes a blindingly fast cross-shaped slash capable of cleaving through defenses and striking multiple targets across the field."
+      },
+      {
+        "name": "Tactical Prowess",
+        "desc": "Drawing upon his military command protocols, he can command soldier units and defensive turrets to control the battlefield and overwhelm opponents to seize victory."
+      },
+      {
+        "name": "Cape Barrier & Precision Marksmanship",
+        "desc": "Utilizing his armored cape to deflect incoming energy attacks and his arm-cannon for long-range suppressive fire, he seamlessly transitions between impenetrable defense and calculated offense."
       }
     ],
     "color": "#FFFFFF",
+    "bg": "seniors_bg.png",
+    "franchiseLogo": "rockmanexe_logo.webp",
     "nameGradient": [
       "#eceef3",
       "#a3a8b5",
@@ -1696,30 +1731,42 @@
     "heightScale": 1,
     "nameAliases": [
       "Colonel.EXE"
-    ]
+    ],
+    "pronoun": "he"
   },
   {
     "id": "S4",
     "code": "irx",
     "gen": 0,
     "name": "Iris.EXE",
-    "nickname": "NOT REGISTERED YET",
-    "bio": "NOT REGISTERED YET",
-    "birthdate": "NOT REGISTERED YET",
-    "occupation": "NOT REGISTERED YET",
+    "nickname": "Iris.EXE",
+    "bio": "Originally created alongside her twin brother, Colonel.EXE, as the peaceful, empathy-driven counterpart of an experimental combat-program duo, Iris.EXE is gentle, perceptive, and deeply compassionate. Over time, she developed a genuine amusement for humans—slowly becoming influenced by their quirks and forming meaningful connections with people that ultimately gave both her and her brother a brand-new purpose in life.\n\nNow living peacefully among her extended family, she has embraced her role as a beloved, laid-back auntie who warmly caters to everyone and goes out of her way to be hospitable.",
+    "birthdate": "Unknown",
+    "occupation": "Caretaker / Housekeeper",
     "cherishes": [
-      "NOT REGISTERED YET"
+      "Human Reactions"
     ],
     "dislikes": [
-      "NOT REGISTERED YET"
+      "War",
+      "Dogs"
     ],
     "abilities": [
       {
-        "name": "NOT REGISTERED YET",
-        "desc": "NOT REGISTERED YET"
+        "name": "Pacification & Healing Pulse",
+        "desc": "Built as the pacifistic counterpart to her brother's combat programming, Iris can emit soothing energy waves capable of calming erratic entities, neutralizing volatile threats, and mending digital or physical wounds."
+      },
+      {
+        "name": "Dimensional Network Traversal",
+        "desc": "Leveraging her unique, non-standard digital architecture, she can slip effortlessly through unseen pathways and localized networks to appear wherever she is needed or quietly watch over her loved ones."
+      },
+      {
+        "name": "Twin Resonance (Colonel Link)",
+        "desc": "Built from the exact same foundational core as her brother, Iris shares an innate synchronization with Colonel.EXE, allowing her to bolster his defenses or stabilize his energy whenever they act in tandem."
       }
     ],
     "color": "#FFFFFF",
+    "bg": "seniors_bg.png",
+    "franchiseLogo": "rockmanexe_logo.webp",
     "nameGradient": [
       "#eceef3",
       "#a3a8b5",
@@ -1733,7 +1780,8 @@
     "heightScale": 1,
     "nameAliases": [
       "Iris.EXE"
-    ]
+    ],
+    "pronoun": "she"
   },
   {
     "id": "S5",
@@ -1748,23 +1796,37 @@
     "code": "mri",
     "gen": 0,
     "name": "Mari",
-    "nickname": "NOT REGISTERED YET",
-    "bio": "NOT REGISTERED YET",
-    "birthdate": "NOT REGISTERED YET",
-    "occupation": "NOT REGISTERED YET",
+    "nickname": "Mari Kinakashi (née Ohara)",
+    "bio": "Retaining her signature eccentric charm, boundless energy, and theatrical flair, Mari is now in her sixties—though you would never guess it given her remarkably youthful skin and unstoppable stamina. Years ago, she walked away from the prestigious Ohara family after they tried to force her into upholding rigid traditions at the expense of her own passions and well-being. When she chose to stay with a member of a rival family, the Oharas cut her off permanently.\n\nUndeterred, Mari and her husband thrived on their own, building their fortune back up from the ground up. Today, she is a renowned vocal instructor at Japan's premier music academies and a sought-after supervisor who has guided countless idol groups to massive success through her hard-earned industry wisdom.",
+    "birthdate": "June 13",
+    "occupation": "Vocal Instructor / Idol Supervisor",
     "cherishes": [
-      "NOT REGISTERED YET"
+      "Singing",
+      "Horseback Riding",
+      "Industrial Metal Music",
+      "Stewshine"
     ],
     "dislikes": [
-      "NOT REGISTERED YET"
+      "Natto",
+      "Pickled Plums",
+      "Rigid Family Traditions"
     ],
     "abilities": [
       {
-        "name": "NOT REGISTERED YET",
-        "desc": "NOT REGISTERED YET"
+        "name": "Virtuoso Vocal Talent",
+        "desc": "Possessing an extraordinary vocal range, power, and control, Mari's singing voice is nothing short of phenomenal and remains completely undiminished with age."
+      },
+      {
+        "name": "Persuasive Rhetoric & Ethics",
+        "desc": "Remarkably sharp-witted and ethically grounded, she can dismantle almost any argument and win virtually every debate—all delivered with her unmistakable, dramatic Mari flair."
+      },
+      {
+        "name": "Cryokinesis",
+        "desc": "Beneath her glamorous idol-mentor exterior, Mari wields genuine ice powers, freely generating and manipulating frost and ice however she pleases."
       }
     ],
     "color": "#FFFFFF",
+    "franchiseLogo": "aqours.png",
     "nameGradient": [
       "#eceef3",
       "#a3a8b5",
@@ -1778,30 +1840,45 @@
     "heightScale": 1,
     "nameAliases": [
       "Mari"
-    ]
+    ],
+    "pronoun": "she"
   },
   {
     "id": "S7",
     "code": "dia",
     "gen": 0,
     "name": "Dia",
-    "nickname": "NOT REGISTERED YET",
-    "bio": "NOT REGISTERED YET",
-    "birthdate": "NOT REGISTERED YET",
-    "occupation": "NOT REGISTERED YET",
+    "nickname": "Dia Kurosawa",
+    "bio": "Retaining her dignified poise, strict discipline, and unyielding pride from her youth, Dia Kurosawa now carries herself with the seasoned authority of a woman in her sixties—though, much like her longtime confidant Mari, she has aged remarkably gracefully. Having walked a parallel path of navigating traditional expectations alongside her closest friend, Dia channeled her natural leadership and unwavering sense of duty into academia.\n\nToday, she serves as a highly respected university Dean who commands immediate respect and undivided attention the moment she enters a room. In return for her strict standards, she guides her students to reach their fullest potential and treats everyone under her care with absolute fairness.",
+    "birthdate": "January 1",
+    "occupation": "University Dean",
     "cherishes": [
-      "NOT REGISTERED YET"
+      "Matcha-flavored sweets",
+      "Pudding",
+      "Her Sister Ruby",
+      "School Idols"
     ],
     "dislikes": [
-      "NOT REGISTERED YET"
+      "Hamburger Steak",
+      "Gratin",
+      "Indecisiveness"
     ],
     "abilities": [
       {
-        "name": "NOT REGISTERED YET",
-        "desc": "NOT REGISTERED YET"
+        "name": "Authoritative Leadership",
+        "desc": "Commands immediate respect and undivided attention in any room, rallying students and faculty alike through unwavering poise and natural authority."
+      },
+      {
+        "name": "Decisive Judgment",
+        "desc": "Excels at evaluating complex situations with clarity and conviction, making firm, fair decisions without hesitation."
+      },
+      {
+        "name": "Accomplished Performance & Grace",
+        "desc": "Retains the refined vocal talent, choreography, and stage presence of her idol days, able to sing and dance with effortless elegance in her own right."
       }
     ],
     "color": "#FFFFFF",
+    "franchiseLogo": "aqours.png",
     "nameGradient": [
       "#eceef3",
       "#a3a8b5",
@@ -1815,7 +1892,8 @@
     "heightScale": 1,
     "nameAliases": [
       "Dia"
-    ]
+    ],
+    "pronoun": "she"
   },
   {
     "id": "S8",
@@ -1830,23 +1908,35 @@
     "code": "xch",
     "gen": 0,
     "name": "X",
-    "nickname": "NOT REGISTERED YET",
-    "bio": "NOT REGISTERED YET",
-    "birthdate": "NOT REGISTERED YET",
-    "occupation": "NOT REGISTERED YET",
+    "nickname": "X",
+    "bio": "A compassionate Reploid who hates senseless conflict, X serves as the leading commander of the Irregular Hunters. Since the defeat of Lumine and the Jacob Orbital Elevator crisis, no major threats have surfaced, leaving the Hunters so effective that his daily routines have grown stale. While his peers embrace their hard-earned peace, X still feels adrift without a crisis to resolve.\n\nNow wearing a casual, human-like appearance instead of his standard Reploid armor, X doubts how mimicking humans makes him a better Hunter—but he is willing to figure it out and give a peaceful life a real shot.",
+    "birthdate": "December 17",
+    "occupation": "S-Class Irregular Hunter",
     "cherishes": [
-      "NOT REGISTERED YET"
+      "Times of Peace"
     ],
     "dislikes": [
-      "NOT REGISTERED YET"
+      "Fighting",
+      "Violence",
+      "Senseless Destruction"
     ],
     "abilities": [
       {
-        "name": "NOT REGISTERED YET",
-        "desc": "NOT REGISTERED YET"
+        "name": "X-Buster (Rock Buster Mark 17)",
+        "desc": "Fires concentrated, solar-powered energy shots designed to protect the innocent and restore order."
+      },
+      {
+        "name": "Variable Weapon System",
+        "desc": "Grants X access to an arsenal of over 70 distinct ancient weapons, allowing him to adapt to any combat scenario."
+      },
+      {
+        "name": "Modular Armor Systems",
+        "desc": "Allows X to equip specialized armor sets tailored for different situations, including flight, heavy firepower, and reinforced defense."
       }
     ],
     "color": "#FFFFFF",
+    "bg": "Irregular_hunters_bg.png",
+    "franchiseLogo": "Rockman_X_Logo.svg",
     "nameGradient": [
       "#eceef3",
       "#a3a8b5",
@@ -1860,30 +1950,44 @@
     "heightScale": 1,
     "nameAliases": [
       "X"
-    ]
+    ],
+    "pronoun": "he"
   },
   {
     "id": "S10",
     "code": "zer",
     "gen": 0,
     "name": "Zero",
-    "nickname": "NOT REGISTERED YET",
-    "bio": "NOT REGISTERED YET",
-    "birthdate": "NOT REGISTERED YET",
-    "occupation": "NOT REGISTERED YET",
+    "nickname": "Zero",
+    "bio": "Retaining the fierce loyalty and decisive edge of his original self, Zero has finally learned to embrace who he truly is as an individual—dropping the emotional mask he once hid behind and allowing himself to be vulnerable around those he trusts.\n\nRather than fighting out of cold obligation, he draws strength directly from his personal connections, fighting wholeheartedly for the people he cares about while using his hard-earned expertise and life experiences to mentor them and help them grow.",
+    "birthdate": "April 26",
+    "occupation": "SA-Irregular Hunter",
     "cherishes": [
-      "NOT REGISTERED YET"
+      "Mentoring",
+      "Haircare"
     ],
     "dislikes": [
-      "NOT REGISTERED YET"
+      "His Origins",
+      "Long Monologues",
+      "Innocent Casualties"
     ],
     "abilities": [
       {
-        "name": "NOT REGISTERED YET",
-        "desc": "NOT REGISTERED YET"
+        "name": "Z-Saber Mastery",
+        "desc": "Wields his signature energy blade with lethal precision, commanding an arsenal of 32 distinct combat techniques and elemental arts."
+      },
+      {
+        "name": "Superior Ancient Architecture",
+        "desc": "Built with advanced specifications that far outclass modern Reploids, boasting raw destructive output that newer models can barely hope to replicate."
+      },
+      {
+        "name": "Measured Patience & Diplomacy",
+        "desc": "Having matured past his impulsive tendencies, Zero consciously slows down to think situations through and exhausts every ounce of patience to talk things out before drawing his blade."
       }
     ],
     "color": "#FFFFFF",
+    "bg": "Irregular_hunters_bg.png",
+    "franchiseLogo": "Rockman_X_Logo.svg",
     "nameGradient": [
       "#eceef3",
       "#a3a8b5",
@@ -1897,30 +2001,43 @@
     "heightScale": 1,
     "nameAliases": [
       "Zero"
-    ]
+    ],
+    "pronoun": "he"
   },
   {
     "id": "S11",
     "code": "axl",
     "gen": 0,
     "name": "Axl",
-    "nickname": "NOT REGISTERED YET",
-    "bio": "NOT REGISTERED YET",
-    "birthdate": "NOT REGISTERED YET",
-    "occupation": "NOT REGISTERED YET",
+    "nickname": "Axl",
+    "bio": "A prototype New Generation Reploid who walked away from the Red Alert syndicate to fight alongside X and Zero, Axl remains the exact same boyish, headstrong, and trigger-happy Hunter he has always been—even after surviving the Lumine crisis and the Jakob Orbital Elevator incident. While X wrestles with the quiet monotony of peacetime and Zero focuses on mentoring others, Axl takes everything in stride with his usual energetic optimism, sharp wit, and eagerness for action.\n\nUnbothered by the mysteries surrounding his past or the shattered gem on his helmet, he continues serving as a loyal Irregular Hunter who keeps his teammates grounded while enthusiastically diving headfirst into whatever comes next.",
+    "birthdate": "July 17",
+    "occupation": "S-Class Irregular Hunter",
     "cherishes": [
-      "NOT REGISTERED YET"
+      "Battling",
+      "Flaunting"
     ],
     "dislikes": [
-      "NOT REGISTERED YET"
+      "Boredom",
+      "Injustice"
     ],
     "abilities": [
       {
-        "name": "NOT REGISTERED YET",
-        "desc": "NOT REGISTERED YET"
+        "name": "A-Trans & Copy Shot",
+        "desc": "Fires specialized Copy Shots to extract enemy DNA data, allowing him to shapeshift into similarly sized Reploids and replicate their unique abilities."
+      },
+      {
+        "name": "Dual Axl Bullets & Heavy Arsenal",
+        "desc": "An agile, high-speed marksman capable of rapid-firing his signature energy pistols in any direction while swapping between an assortment of specialized ranged weapons."
+      },
+      {
+        "name": "Aerial Hover & Tactical Roll",
+        "desc": "Utilizes built-in leg boosters and retractable back wings to hover mid-air indefinitely while moving, paired with an evasive combat roll to dodge incoming fire."
       }
     ],
     "color": "#FFFFFF",
+    "bg": "Irregular_hunters_bg.png",
+    "franchiseLogo": "Rockman_X_Logo.svg",
     "nameGradient": [
       "#eceef3",
       "#a3a8b5",
@@ -1934,7 +2051,8 @@
     "heightScale": 1,
     "nameAliases": [
       "Axl"
-    ]
+    ],
+    "pronoun": "he"
   },
   {
     "id": "S12",
@@ -1958,6 +2076,8 @@
       }
     ],
     "color": "#FFFFFF",
+    "bg": "Irregular_hunters_bg.png",
+    "franchiseLogo": "Rockman_X_Logo.svg",
     "nameGradient": [
       "#eceef3",
       "#a3a8b5",
@@ -1995,6 +2115,8 @@
       }
     ],
     "color": "#FFFFFF",
+    "bg": "Irregular_hunters_bg.png",
+    "franchiseLogo": "Rockman_X_Logo.svg",
     "nameGradient": [
       "#eceef3",
       "#a3a8b5",
