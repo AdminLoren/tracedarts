@@ -1621,9 +1621,9 @@
     "color": "#FFFFFF",
     "bg": "seniors_bg.png",
     "nameGradient": [
-      "#eceef3",
-      "#a3a8b5",
-      "#d3d6de"
+      "#fff3e6",
+      "#f6dcc0",
+      "#ff7a7a"
     ],
     "bgm": {
       "file": "bgm_sor.mp3",
@@ -1674,9 +1674,9 @@
     "bg": "seniors_bg.png",
     "franchiseLogo": "KyoukaiNoKanataLogo.webp",
     "nameGradient": [
-      "#eceef3",
-      "#a3a8b5",
-      "#d3d6de"
+      "#a9cdbd",
+      "#cfd49a",
+      "#e8b84e"
     ],
     "bgm": {
       "file": "bgm_aya.mp3",
@@ -1724,9 +1724,9 @@
     "bg": "seniors_bg.png",
     "franchiseLogo": "rockmanexe_logo.webp",
     "nameGradient": [
-      "#eceef3",
-      "#a3a8b5",
-      "#d3d6de"
+      "#4fc3d6",
+      "#8fd6d0",
+      "#f0c660"
     ],
     "bgm": {
       "file": "bgm_col.mp3",
@@ -1773,9 +1773,9 @@
     "bg": "seniors_bg.png",
     "franchiseLogo": "rockmanexe_logo.webp",
     "nameGradient": [
-      "#eceef3",
-      "#a3a8b5",
-      "#d3d6de"
+      "#e8a0b8",
+      "#d98fb0",
+      "#58d0f0"
     ],
     "bgm": {
       "file": "bgm_irx.mp3",
@@ -1833,9 +1833,9 @@
     "color": "#FFFFFF",
     "franchiseLogo": "aqours.png",
     "nameGradient": [
-      "#eceef3",
-      "#a3a8b5",
-      "#d3d6de"
+      "#d19bff",
+      "#b87cf2",
+      "#8fd7ff"
     ],
     "bgm": {
       "file": "bgm_mri.mp3",
@@ -1885,9 +1885,9 @@
     "color": "#FFFFFF",
     "franchiseLogo": "aqours.png",
     "nameGradient": [
-      "#eceef3",
-      "#a3a8b5",
-      "#d3d6de"
+      "#ff7a8a",
+      "#ee4a63",
+      "#ffa0ae"
     ],
     "bgm": {
       "file": "bgm_dia.mp3",
@@ -1943,9 +1943,9 @@
     "bg": "Irregular_hunters_bg.png",
     "franchiseLogo": "Rockman_X_Logo.svg",
     "nameGradient": [
-      "#eceef3",
-      "#a3a8b5",
-      "#d3d6de"
+      "#4f9bff",
+      "#7cc4ff",
+      "#7fe6ff"
     ],
     "bgm": {
       "file": "bgm_xch.mp3",
@@ -1994,9 +1994,9 @@
     "bg": "Irregular_hunters_bg.png",
     "franchiseLogo": "Rockman_X_Logo.svg",
     "nameGradient": [
-      "#eceef3",
-      "#a3a8b5",
-      "#d3d6de"
+      "#ff5a5a",
+      "#ff8a5a",
+      "#ffd24a"
     ],
     "bgm": {
       "file": "bgm_zer.mp3",
@@ -2044,9 +2044,9 @@
     "bg": "Irregular_hunters_bg.png",
     "franchiseLogo": "Rockman_X_Logo.svg",
     "nameGradient": [
-      "#eceef3",
-      "#a3a8b5",
-      "#d3d6de"
+      "#ffa23a",
+      "#ffc46a",
+      "#f0554a"
     ],
     "bgm": {
       "file": "bgm_axl.mp3",
@@ -2084,9 +2084,9 @@
     "bg": "Irregular_hunters_bg.png",
     "franchiseLogo": "Rockman_X_Logo.svg",
     "nameGradient": [
-      "#eceef3",
-      "#a3a8b5",
-      "#d3d6de"
+      "#ffe066",
+      "#ffc2a0",
+      "#ff6f8a"
     ],
     "bgm": {
       "file": "bgm_aly.mp3",
@@ -2123,9 +2123,9 @@
     "bg": "Irregular_hunters_bg.png",
     "franchiseLogo": "Rockman_X_Logo.svg",
     "nameGradient": [
-      "#eceef3",
-      "#a3a8b5",
-      "#d3d6de"
+      "#ff8fbb",
+      "#ffb3d1",
+      "#caa8ff"
     ],
     "bgm": {
       "file": "bgm_iri.mp3",
