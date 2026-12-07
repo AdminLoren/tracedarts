@@ -21,8 +21,10 @@ COTA.relationship = (function () {
   function renderRoster() {
     const gen2Wrap = document.getElementById("rel-roster-gen2");
     const gen1Wrap = document.getElementById("rel-roster-gen1");
+    const seniorsWrap = document.getElementById("rel-roster-seniors");
     gen2Wrap.innerHTML = allCharacters.filter((c) => c.gen === 2).map(rosterCardTemplate).join("");
     gen1Wrap.innerHTML = allCharacters.filter((c) => c.gen === 1).map(rosterCardTemplate).join("");
+    seniorsWrap.innerHTML = allCharacters.filter((c) => c.gen === 0).map(rosterCardTemplate).join("");
 
     document.querySelectorAll(".rel-roster-card").forEach((el) => {
       el.addEventListener("click", () => onRosterPick(el.dataset.id));
