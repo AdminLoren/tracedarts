@@ -2330,5 +2330,104 @@
     "title": "Big Sis Spectator",
     "specificTitle": "NOT REGISTERED YET",
     "bio": "Riko was always well aware of Riku's obvious crush on Alicia, though it eventually stopped being a laughing matter once she realized Alicia actually harbored mutual feelings for her younger brother. At that point, she stopped teasing and simply became thoroughly invested in watching how the two of them would fumble their way through it, knowing all too well how their minds function."
+  },
+  {
+    "id": "riku-rko",
+    "pair": [
+      "A4",
+      "A16"
+    ],
+    "type": "Siblings",
+    "title": "Kin at War",
+    "specificTitle": "NOT REGISTERED YET",
+    "bio": "Riko and Riku's back-and-forth banter has escalated to such a deadpan, unreadable level that onlookers can rarely tell at first glance whether the two are genuinely arguing or just messing around. They embarrass each other in public with such effortless, casual precision that outsiders often miss the deeper sibling bond and unspoken trust underneath all the roasting."
+  },
+  {
+    "id": "set-rko",
+    "pair": [
+      "A8",
+      "A16"
+    ],
+    "type": "Acquaintances",
+    "title": "The Valkyrian Shindou",
+    "specificTitle": "NOT REGISTERED YET",
+    "bio": "Having only caught a brief glimpse of her friend Riku's older sister, Setsuna was instantly left in absolute awe. Despite never actually witnessing Riko wield a blade firsthand, hearing stories of her reign as Nijigasaki's fencing champion completely captivated her—leaving Setsuna marveling at how someone so effortlessly graceful and striking could be so formidable in combat, as if she had stepped straight out of the pages of a fantasy novel."
+  },
+  {
+    "id": "rko-mea",
+    "pair": [
+      "A16",
+      "B1"
+    ],
+    "type": "Aunt and Niece",
+    "title": "Little Girl with a Blade",
+    "specificTitle": "NOT REGISTERED YET",
+    "bio": "Meari struggles to understand Riko's relentless drive to push herself and grow stronger in battle. Having experienced firsthand what it means to be exploited by someone far out of her league, Meari watches Riko's ambition with quiet apprehension—determined to keep the younger fighter from ever falling victim to the same kind of manipulation she once endured."
+  },
+  {
+    "id": "rko-han",
+    "pair": [
+      "A16",
+      "B2"
+    ],
+    "type": "Uncle and Niece",
+    "title": "The Sleeper Unit",
+    "specificTitle": "NOT REGISTERED YET",
+    "bio": "Upon learning that her sweet, gentle uncle actually possesses extensive experience with katanas, Riko was left completely starstruck—never having expected such a sharp, formidable past from him. When she eagerly asked him to train her, however, Hanzo gently turned her down, explaining that he has long since switched to hand-to-hand combat and humbly claiming that her Uncle Sato has surely surpassed him with a blade by now."
+  },
+  {
+    "id": "rko-sat",
+    "pair": [
+      "A16",
+      "B3"
+    ],
+    "type": "Uncle and Niece",
+    "title": "Incompatible Bladeworks",
+    "specificTitle": "NOT REGISTERED YET",
+    "bio": "Referred to him by Hanzo, Satoshi was more than willing to teach Riko his katana techniques. However, her deeply ingrained fencing footwork and thrust-heavy style proved completely outside his traditional wheelhouse—resulting in an awkward, clashing hybrid of styles that Riko simply cannot apply in an actual battle."
+  },
+  {
+    "id": "rko-mat",
+    "pair": [
+      "A16",
+      "B5"
+    ],
+    "type": "Uncle and Niece",
+    "title": "Sis' Perspective",
+    "specificTitle": "NOT REGISTERED YET",
+    "bio": "Despite remembering her older sister Aki's frequent complaints about him, Riko views Uncle Matsuda in a completely different light. She deeply admires his extensive military expertise and often wonders if he would ever be willing to share his combat secrets with her—provided she can first get past the daunting hurdle of actually working up the nerve to approach him."
+  },
+  {
+    "id": "rko-min",
+    "pair": [
+      "A16",
+      "B7"
+    ],
+    "type": "Adopted Siblings",
+    "title": "Longing for You",
+    "specificTitle": "NOT REGISTERED YET",
+    "bio": "Above all else, Minna has always been the one person Riko truly wishes to be praised by—to her, no amount of popularity, accolades, or physical strength can ever measure up to her older sister. Holding onto the quiet hope that her time in the military will eventually lead her to her missing big sister, Riko pushes forward every day with the goal of finally finding Minna and bringing her home."
+  },
+  {
+    "id": "rko-mei",
+    "pair": [
+      "A16",
+      "B11"
+    ],
+    "type": "Aunt and Niece",
+    "title": "Duelists can Dream",
+    "specificTitle": "NOT REGISTERED YET",
+    "bio": "Curious about the combat traditions of Meili's home realm, Riko eagerly asked if there were any swordmasters among her people. While Meili happily confirmed that trained swordsmen do indeed exist back home, she followed up with a sobering reminder—pointing out that none of them ever signed up for the immense suffering they had to endure just to protect the people of Rulnei, and that true swordsmanship was never simply about the thrill of harmless battle."
+  },
+  {
+    "id": "rko-zer",
+    "pair": [
+      "A16",
+      "S10"
+    ],
+    "type": "Fan and Idol",
+    "title": "Zewo, My Blonde Hero!",
+    "specificTitle": "NOT REGISTERED YET",
+    "bio": "As a young dreamer, Riko first sparked her passion for blade arts by watching the legendary Irregular Hunter Zero in action. The mere mention of Zero in conversation instantly brings out a completely flustered, girlish side of her despite her usual tomboyish demeanor. Captivated by how he remained effortlessly confident in himself yet humble enough to uplift his peers, she practically modeled her entire aspirations after him. Knowing that the very military organization she is pursuing is the Irregular Hunter Base where Zero himself serves only fuels her ambition further, driving her forward with the hope of finally meeting her idol in person."
   }
 ]
