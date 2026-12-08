@@ -113,9 +113,22 @@ COTA.relationship = (function () {
 
   const GROUND_LINE = 0.982;
 
-  function setHeight(imgId, character) {
+  const TALL_STANDARD_CODE = "col";
+
+  function scaleOf(character) {
     const alt = COTA.outfitSets.usesAlt("relationship", character) ? character.altArt : null;
-    const scale = (alt && alt.heightScale) || character.heightScale || 1;
+    return (alt && alt.heightScale) || character.heightScale || 1;
+  }
+
+  function standardFor(charA, charB) {
+    if (charA.code === TALL_STANDARD_CODE) return scaleOf(charA);
+    if (charB.code === TALL_STANDARD_CODE) return scaleOf(charB);
+    return 1;
+  }
+
+  function setHeight(imgId, character, standard) {
+    const alt = COTA.outfitSets.usesAlt("relationship", character) ? character.altArt : null;
+    const scale = scaleOf(character) / standard;
     const feet = (alt && alt.feetLine) || character.feetLine || GROUND_LINE;
     const img = document.getElementById(imgId);
     img.style.transformOrigin = `50% ${feet * 100}%`;
@@ -137,16 +150,18 @@ COTA.relationship = (function () {
     const charB = COTA.data.findCharacter(allCharacters, idB);
     const rel = COTA.data.findRelationship(allRelationships, idA, idB);
 
+    const standard = standardFor(charA, charB);
+
     setRender("rel-char-a-render", charA);
     document.getElementById("rel-char-a-render").alt = charA.name;
-    setHeight("rel-char-a-render", charA);
+    setHeight("rel-char-a-render", charA, standard);
     document.getElementById("rel-char-a-name").src = `assets/images/graffiti_${charA.code}.png`;
     document.getElementById("rel-char-a-name").alt = charA.name;
     document.getElementById("rel-char-a-name").dataset.code = charA.code;
 
     setRender("rel-char-b-render", charB);
     document.getElementById("rel-char-b-render").alt = charB.name;
-    setHeight("rel-char-b-render", charB);
+    setHeight("rel-char-b-render", charB, standard);
     document.getElementById("rel-char-b-name").src = `assets/images/graffiti_${charB.code}.png`;
     document.getElementById("rel-char-b-name").alt = charB.name;
     document.getElementById("rel-char-b-name").dataset.code = charB.code;
