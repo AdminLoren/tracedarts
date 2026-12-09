@@ -129,6 +129,7 @@
     "birthdate": "November 5",
     "occupation": "Student",
     "cherishes": [
+      "Figure Skating",
       "Playing the Guitar",
       "The art of Sculpture"
     ],
@@ -1732,7 +1733,7 @@
       "file": "bgm_col.mp3",
       "title": "Be Somewhere -KokiRemix- (Rockman.EXE Stream)"
     },
-    "quote": "NOT REGISTERED YET",
+    "quote": "I've never been so informal before, its a novel experience, but rest assured, I will not be remiss, I will do what it takes to be a good husband.",
     "heightScale": 1.227,
     "nameAliases": [
       "Colonel.EXE"
@@ -1951,7 +1952,7 @@
       "file": "bgm_xch.mp3",
       "title": "Sky Lagoon -X- (Rockman X4)"
     },
-    "quote": "NOT REGISTERED YET",
+    "quote": "I'm not familiar... with the world around me that is constantly changing. Right... It just feels *too* peaceful... How long will I be scarred by the fighting?",
     "heightScale": 1.156,
     "nameAliases": [
       "X"
@@ -2002,7 +2003,7 @@
       "file": "bgm_zer.mp3",
       "title": "Sky Lagoon -Zero- (Rockman X4)"
     },
-    "quote": "NOT REGISTERED YET",
+    "quote": "This bladework of yours... Hm... Its pretty good, but you're still a slave to your emotions. Stop hesitating.",
     "heightScale": 1.174,
     "nameAliases": [
       "Zero"
