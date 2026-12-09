@@ -151,6 +151,9 @@ COTA.relationship = (function () {
     const rel = COTA.data.findRelationship(allRelationships, idA, idB);
 
     const standard = standardFor(charA, charB);
+    const tallest = Math.max(scaleOf(charA), scaleOf(charB)) / standard;
+    const displayScreen = document.getElementById("relationship-display-screen");
+    displayScreen.style.setProperty("--rel-extra", Math.max(0, tallest - 1).toFixed(3));
 
     setRender("rel-char-a-render", charA);
     document.getElementById("rel-char-a-render").alt = charA.name;
