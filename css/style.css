@@ -825,9 +825,11 @@ img { max-width: 100%; display: block; }
   overflow: hidden;
 }
 .rel-display-screen.active {
-  min-height: calc(100vh - 60px);   display: flex;
+  min-height: calc(100vh - 60px);
+  display: flex;
   flex-direction: column;
   justify-content: center;
+  padding: calc(var(--rel-char-height) * var(--rel-extra, 0) + 24px) 0 48px;
 }
 .rel-display-screen.fade-in { animation: fadeIn 0.4s ease; }
 
@@ -835,8 +837,8 @@ img { max-width: 100%; display: block; }
 .rel-display-screen { --rel-char-height: min(78vh, 760px, 44vw); }
 
 
-@media (min-width: 801px) {
-  .rel-display-screen.active { padding-top: calc(var(--rel-char-height) * 0.15); }
+@media (max-width: 800px) {
+  .rel-display-screen.active { padding-top: calc(var(--rel-extra, 0) * 70vw + 8px); }
 }
 
 .rel-bg {
@@ -927,12 +929,9 @@ img { max-width: 100%; display: block; }
 
 
 .rel-names {
-  position: absolute;
-  bottom: 100%;                 
-  left: 50%;
-  transform: translateX(-50%);
-  width: 125%;                  
-  margin-bottom: 18px;          
+  position: relative;
+  width: 125%;
+  margin: 0 0 18px -12.5%;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -957,6 +956,11 @@ img { max-width: 100%; display: block; }
   max-width: 37%;
   max-height: 92px;
 }
+@media (max-width: 800px) {
+  .rel-names { width: 100%; margin: 0 0 14px; }
+  .rel-char-name { max-height: 70px; }
+  .rel-char-name[data-code="mir"] { max-height: 58px; }
+}
 
 .rel-center-text {
   position: relative;
@@ -980,14 +984,13 @@ img { max-width: 100%; display: block; }
   border-radius: 10px;
   padding: 20px;
 }
-.rel-bio { margin: 0; line-height: 1.7; font-size: clamp(14px, 1.1vw, 16px); }
+.rel-bio { margin: 0; line-height: 1.7; font-size: clamp(14px, 1.1vw, 16px); white-space: pre-line; }
 
 .rel-link-another-btn {
-  position: fixed;
+  display: block;
+  position: relative;
   z-index: 30;
-  left: 50%;
-  bottom: 24px;
-  transform: translateX(-50%);
+  margin: 22px auto 0;
   background: var(--accent-magenta);
   color: var(--bg-void);
   font-weight: 700;
