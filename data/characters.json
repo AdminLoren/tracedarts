@@ -28,7 +28,7 @@
       },
       {
         "name": "Acrobatics",
-        "desc": "Posseses extraordinary agility and body coordination for parkour and tricky maneuvers"
+        "desc": "Possesses extraordinary agility and body coordination for parkour and tricky maneuvers"
       }
     ],
     "color": "#FFFFFF",
@@ -256,7 +256,7 @@
     "abilities": [
       {
         "name": "Comforting Presence",
-        "desc": "Posseses a calming, therapeutic nature designed to make people smile."
+        "desc": "Possesses a calming, therapeutic nature designed to make people smile."
       },
       {
         "name": "Angelic Vocals",
@@ -361,7 +361,7 @@
     "occupation": "Student Council Secretary",
     "cherishes": [
       "Honey",
-      "freetime with friends",
+      "Free time with friends",
       "collecting shoes"
     ],
     "dislikes": [
@@ -612,11 +612,11 @@
       },
       {
         "name": "Retrocognitive Scry",
-        "desc": "Projects their conciousness backwards to an individual's timeline to observe their past memories"
+        "desc": "Projects their consciousness backwards to an individual's timeline to observe their past memories"
       },
       {
         "name": "Drawback: Neural Strain",
-        "desc": "Using abilities triggers migraines and neorological burnouts from the unfiltered noise."
+        "desc": "Using abilities triggers migraines and neurological burnouts from the unfiltered noise."
       }
     ],
     "color": "#FFFFFF",
@@ -956,7 +956,7 @@
     ],
     "dislikes": [
       "Deep bodies of Water",
-      "Presumptious People"
+      "Presumptuous People"
     ],
     "abilities": [
       {
@@ -1097,7 +1097,7 @@
     "gen": 1,
     "name": "Matsuda",
     "nickname": "Matsuda Yuukashi",
-    "bio": "The son of an Author God, Matsuda was subjected to ruthless, military-grade firearms training from a young age to forge him into an elite S-Class Soldier. His life became entirely defined by a single-minded vow: to protect his sister from any further pain, regardless of the toll it took on his own safety.\n\nAfter integrating into Michan’s circle, he slowly unlearned his hyper-vigilance, let down his guard, and built genuine trust with others. Today, he lives as a calm, settled family man, resting easy with the peace he fought so hard to secure and the knowledge that his sister is is in the hands of a good, semi-tolerable man",
+    "bio": "The son of an Author God, Matsuda was subjected to ruthless, military-grade firearms training from a young age to forge him into an elite S-Class Soldier. His life became entirely defined by a single-minded vow: to protect his sister from any further pain, regardless of the toll it took on his own safety.\n\nAfter integrating into Michan’s circle, he slowly unlearned his hyper-vigilance, let down his guard, and built genuine trust with others. Today, he lives as a calm, settled family man, resting easy with the peace he fought so hard to secure and the knowledge that his sister is in the hands of a good, semi-tolerable man",
     "birthdate": "November 7",
     "occupation": "Senior Operations Agent",
     "cherishes": [
@@ -1209,7 +1209,7 @@
     ],
     "dislikes": [
       "Abandonment",
-      "Excercise"
+      "Exercise"
     ],
     "abilities": [
       {
@@ -1915,7 +1915,7 @@
     "gen": 0,
     "name": "X",
     "nickname": "X",
-    "bio": "A compassionate Reploid who hates senseless conflict, X serves as the leading commander of the Irregular Hunters. Since the defeat of Lumine and the Jacob Orbital Elevator crisis, no major threats have surfaced, leaving the Hunters so effective that his daily routines have grown stale. While his peers embrace their hard-earned peace, X still feels adrift without a crisis to resolve.\n\nNow wearing a casual, human-like appearance instead of his standard Reploid armor, X doubts how mimicking humans makes him a better Hunter—but he is willing to figure it out and give a peaceful life a real shot.",
+    "bio": "A compassionate Reploid who hates senseless conflict, X serves as the leading commander of the Irregular Hunters. Since the defeat of Lumine and the Jakob Orbital Elevator crisis, no major threats have surfaced, leaving the Hunters so effective that his daily routines have grown stale. While his peers embrace their hard-earned peace, X still feels adrift without a crisis to resolve.\n\nNow wearing a casual, human-like appearance instead of his standard Reploid armor, X doubts how mimicking humans makes him a better Hunter—but he is willing to figure it out and give a peaceful life a real shot.",
     "birthdate": "December 17",
     "occupation": "S-Class Irregular Hunter",
     "cherishes": [
