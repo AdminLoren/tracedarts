@@ -3,6 +3,89 @@ window.COTA = window.COTA || {};
 COTA.app = (function () {
   let currentTab = "home";
   let ready = false;
+  let introActive = true;
+  let skipRequested = false;
+  const HOME_MUSIC = "home_bgm.mp3";
+  const HOME_MUSIC_TITLE = "Planet Wisp - Area (Sonic Colors)";
+
+  const TABS = ["home", "lore", "relationship", "stories"];
+
+  function savedTab() {
+    try {
+      const tab = sessionStorage.getItem("cota-tab");
+      return TABS.includes(tab) ? tab : "home";
+    } catch (e) {
+      return "home";
+    }
+  }
+
+  function saveTab(tabName) {
+    try {
+      sessionStorage.setItem("cota-tab", tabName);
+    } catch (e) {}
+  }
+
+  function savedProfile() {
+    try {
+      return sessionStorage.getItem("cota-profile");
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function startOnTab(tabName) {
+    document.querySelectorAll(".tab-panel").forEach((panel) => {
+      panel.classList.toggle("active", panel.id === `tab-${tabName}`);
+    });
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.tab === tabName);
+    });
+    currentTab = tabName;
+    stopListeningForIntroSkip();
+    showHeaderNow();
+
+    if (tabName === "lore") {
+      const profile = savedProfile();
+      profile ? COTA.lore.openCharacterById(profile) : COTA.lore.enter();
+    }
+    if (tabName === "stories") COTA.stories.enter();
+    if (tabName === "relationship") {
+      COTA.relationship.enter();
+      COTA.relationship.playMusic();
+    }
+  }
+
+  function showHeaderNow() {
+    const header = document.getElementById("site-header");
+    header.classList.add("header-pop");
+    header.classList.remove("header-hold");
+  }
+
+  function onIntroSkip() {
+    if (!introActive) return;
+    skipRequested = true;
+    if (ready) showHeaderNow();
+  }
+
+  function listenForIntroSkip() {
+    ["pointerdown", "keydown"].forEach((type) => {
+      document.addEventListener(type, onIntroSkip, true);
+    });
+  }
+
+  function stopListeningForIntroSkip() {
+    introActive = false;
+    ["pointerdown", "keydown"].forEach((type) => {
+      document.removeEventListener(type, onIntroSkip, true);
+    });
+  }
+
+  // The song must be at MUSIC_REVEAL_POSITION seconds when the title animation finishes.
+  function homeMusicPlan() {
+    const rest = COTA.home.restDelaySeconds();
+    const reveal = COTA.home.MUSIC_REVEAL_POSITION;
+    return { startAt: Math.max(0, reveal - rest), delayMs: Math.max(0, (rest - reveal) * 1000) };
+  }
 
   function goToTab(tabName, opts = {}) {
     if (!ready) return;
@@ -20,6 +103,7 @@ COTA.app = (function () {
         btn.classList.toggle("active", btn.dataset.tab === tabName);
       });
       currentTab = tabName;
+      saveTab(tabName);
       window.scrollTo(0, 0);
 
       if (tabName === "home") {
@@ -109,6 +193,9 @@ COTA.app = (function () {
     track(waitFor(document.fonts ? document.fonts.ready : null, 8000));
     track(waitFor(videoLoaded(document.querySelector(".home-lore-bg")), 8000));
     track(waitFor(imageLoaded("assets/images/home_bg.png"), 8000));
+    if (savedTab() === "home") {
+      track(waitFor(COTA.audio.prepareMusic(HOME_MUSIC, homeMusicPlan().startAt), 15000));
+    }
 
     const dataPromise = Promise.all([COTA.data.getCharacters(), COTA.data.getRelationships()]);
     track(waitFor(dataPromise, 15000));
@@ -142,9 +229,20 @@ COTA.app = (function () {
       screen.classList.add("is-done");
       window.setTimeout(() => screen.remove(), 700);
     }
+    if (skipRequested) showHeaderNow();
+    const startTab = savedTab();
+    if (startTab !== "home") {
+      window.setTimeout(() => startOnTab(startTab), 300);
+      return;
+    }
     window.setTimeout(() => {
+      const plan = homeMusicPlan();
+      window.setTimeout(() => {
+        COTA.audio.playMusic(HOME_MUSIC, HOME_MUSIC_TITLE, { usePrepared: true });
+      }, plan.delayMs);
       COTA.home.play(() => {
-        document.getElementById("site-header").classList.remove("header-hold");
+        stopListeningForIntroSkip();
+        showHeaderNow();
       });
     }, 700);
   }
@@ -165,7 +263,7 @@ COTA.app = (function () {
 
     COTA.audio.init();
     COTA.home.render();
-    COTA.audio.playMusic("home_bgm.mp3", "Planet Wisp - Area (Sonic Colors)");
+    listenForIntroSkip();
 
     loadEverything().then(finishLoading, finishLoading);
   }
