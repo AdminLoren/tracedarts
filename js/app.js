@@ -34,6 +34,7 @@ COTA.app = (function () {
   }
 
   function startOnTab(tabName) {
+    if (tabName === "home") return;
     document.querySelectorAll(".tab-panel").forEach((panel) => {
       panel.classList.toggle("active", panel.id === `tab-${tabName}`);
     });
@@ -80,7 +81,7 @@ COTA.app = (function () {
     });
   }
 
-  // The song must be at MUSIC_REVEAL_POSITION seconds when the title animation finishes.
+
   function homeMusicPlan() {
     const rest = COTA.home.restDelaySeconds();
     const reveal = COTA.home.MUSIC_REVEAL_POSITION;
@@ -245,6 +246,18 @@ COTA.app = (function () {
         showHeaderNow();
       });
     }, 700);
+
+
+    window.setTimeout(() => {
+      const panel = document.getElementById("tab-home");
+      if (currentTab === "home" && !panel.classList.contains("home-play")) {
+        COTA.home.play(() => {
+          stopListeningForIntroSkip();
+          showHeaderNow();
+        });
+        COTA.audio.playMusic(HOME_MUSIC, HOME_MUSIC_TITLE);
+      }
+    }, 2500);
   }
 
   function init() {
