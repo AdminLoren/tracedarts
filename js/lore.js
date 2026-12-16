@@ -167,7 +167,15 @@ COTA.lore = (function () {
     introTimer = window.setTimeout(() => selectScreen.classList.remove("select-anim"), 3000);
   }
 
+  function rememberProfile(id) {
+    try {
+      if (id) sessionStorage.setItem("cota-profile", id);
+      else sessionStorage.removeItem("cota-profile");
+    } catch (e) {}
+  }
+
   function showSelectScreen() {
+    rememberProfile(null);
     window.scrollTo(0, 0);
     document.getElementById("lore-index-screen").classList.remove("active");
     const selectScreen = document.getElementById("lore-select-screen");
@@ -287,6 +295,7 @@ COTA.lore = (function () {
   }
 
   function renderIndexContent(character) {
+    rememberProfile(character.id);
     closeOutfitModal();
     const outfits = getOutfits(character);
     const activeOutfit = equippedAlt[character.id] ? outfits[1] : outfits[0];
