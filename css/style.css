@@ -830,7 +830,6 @@ img { max-width: 100%; display: block; }
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: calc(var(--rel-char-height) * var(--rel-extra, 0) + 24px) 0 48px;
 }
 .rel-display-screen.fade-in { animation: fadeIn 0.4s ease; }
 
@@ -838,8 +837,8 @@ img { max-width: 100%; display: block; }
 .rel-display-screen { --rel-char-height: min(78vh, 760px, 44vw); }
 
 
-@media (max-width: 800px) {
-  .rel-display-screen.active { padding-top: calc(var(--rel-extra, 0) * 70vw + 8px); }
+@media (min-width: 801px) {
+  .rel-display-screen.active { padding-top: calc(var(--rel-char-height) * 0.15); }
 }
 
 .rel-bg {
@@ -930,9 +929,12 @@ img { max-width: 100%; display: block; }
 
 
 .rel-names {
-  position: relative;
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
   width: 125%;
-  margin: 0 0 18px -12.5%;
+  margin-bottom: 18px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -956,11 +958,6 @@ img { max-width: 100%; display: block; }
 .rel-char-name[data-code="mir"] {
   max-width: 37%;
   max-height: 92px;
-}
-@media (max-width: 800px) {
-  .rel-names { width: 100%; margin: 0 0 14px; }
-  .rel-char-name { max-height: 70px; }
-  .rel-char-name[data-code="mir"] { max-height: 58px; }
 }
 
 .rel-center-text {
@@ -988,10 +985,11 @@ img { max-width: 100%; display: block; }
 .rel-bio { margin: 0; line-height: 1.7; font-size: clamp(14px, 1.1vw, 16px); white-space: pre-line; }
 
 .rel-link-another-btn {
-  display: block;
-  position: relative;
+  position: fixed;
   z-index: 30;
-  margin: 22px auto 0;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
   background: var(--accent-magenta);
   color: var(--bg-void);
   font-weight: 700;
@@ -1988,6 +1986,11 @@ img { max-width: 100%; display: block; }
   animation-delay: var(--home-rest-delay, 4s);
 }
 @keyframes homeFadeIn { from { opacity: 0; } to { opacity: 1; } }
+.home-settled .home-title,
+.home-settled .home-letter,
+.home-settled .home-subtitle,
+.home-settled .home-lore-bg-wrap,
+.home-settled .home-cta-section { opacity: 1; animation: none; }
 
 .select-anim .select-splash-text { animation: introFadeIn 0.7s ease-out backwards; }
 .select-anim .select-splash-hint { animation: introFadeIn 0.7s ease-out 0.25s backwards; }
