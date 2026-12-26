@@ -38,16 +38,13 @@
     },
     "voicelines": [
       {
-        "quote": "So you want me to do another front flip? I guess it can't be helped, leave it to me!",
-        "file": "voice_fum.mp3"
+        "quote": "So you want me to do another front flip? I guess it can't be helped, leave it to me!"
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "isDefault": true,
@@ -113,16 +110,13 @@
     },
     "voicelines": [
       {
-        "quote": "Wow! you're really something aren't you? Hehehe~, I myself am a sight to be seen! A genius if you will, call me that from now on okay?",
-        "file": "voice_ali.mp3"
+        "quote": "Wow! you're really something aren't you? Hehehe~, I myself am a sight to be seen! A genius if you will, call me that from now on okay?"
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.0,
@@ -185,16 +179,13 @@
     },
     "voicelines": [
       {
-        "quote": "You're staring too much don't you think? Hehehe~ Your hearts in a daze~.",
-        "file": "voice_vys.mp3"
+        "quote": "You're staring too much don't you think? Hehehe~ Your hearts in a daze~."
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.047,
@@ -256,16 +247,13 @@
     },
     "voicelines": [
       {
-        "quote": "Everyone keeps hyping me up as the prodigy of ages. Eugh... If only I can actually do something meaningful with my talents.",
-        "file": "voice_riku.mp3"
+        "quote": "Everyone keeps hyping me up as the prodigy of ages. Eugh... If only I can actually do something meaningful with my talents."
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.004,
@@ -326,16 +314,13 @@
     },
     "voicelines": [
       {
-        "quote": "Bread crusts? That sounds delicious, I wanna get some! Come on let's go!",
-        "file": "voice_emm.mp3"
+        "quote": "Bread crusts? That sounds delicious, I wanna get some! Come on let's go!"
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "franchiseLogo": "nijigasaki_logo.svg",
@@ -397,16 +382,13 @@
     },
     "voicelines": [
       {
-        "quote": "Oh? And where do you think you're looking? Fufufu~ Hey.. Maybe I don't mind one bit..",
-        "file": "voice_kar.mp3"
+        "quote": "Oh? And where do you think you're looking? Fufufu~ Hey.. Maybe I don't mind one bit.."
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "franchiseLogo": "nijigasaki_logo.svg",
@@ -467,16 +449,13 @@
     },
     "voicelines": [
       {
-        "quote": "You're flat out wrong. Of course I'm into watching anime as well. Why would you think otherwise?",
-        "file": "voice_fko.mp3"
+        "quote": "You're flat out wrong. Of course I'm into watching anime as well. Why would you think otherwise?"
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.0,
@@ -540,16 +519,13 @@
     },
     "voicelines": [
       {
-        "quote": "You don't need to worry about me! I'm too excited to back down now!",
-        "file": "voice_set.mp3"
+        "quote": "You don't need to worry about me! I'm too excited to back down now!"
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "franchiseLogo": "nijigasaki_logo.svg",
@@ -614,16 +590,13 @@
     },
     "voicelines": [
       {
-        "quote": "Please remember I'm part of the student council. If you need someone to talk to, I'll always be here.",
-        "file": "voice_shi.mp3"
+        "quote": "Please remember I'm part of the student council. If you need someone to talk to, I'll always be here."
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "franchiseLogo": "nijigasaki_logo.svg",
@@ -686,16 +659,13 @@
     },
     "voicelines": [
       {
-        "quote": "What..? The shaking..? Does it scare you..? Don't mind it... Don't worry, it doesn't bother me at all...",
-        "file": "voice_rik.mp3"
+        "quote": "What..? The shaking..? Does it scare you..? Don't mind it... Don't worry, it doesn't bother me at all..."
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "birthdateLabel": "Fostered Date",
@@ -756,16 +726,13 @@
     },
     "voicelines": [
       {
-        "quote": "What is it? Huh? You wanna know more about me? I'm not telling. I ain't giving you jack. Forget about it.",
-        "file": "voice_geo.mp3"
+        "quote": "What is it? Huh? You wanna know more about me? I'm not telling. I ain't giving you jack. Forget about it."
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.043,
@@ -817,16 +784,13 @@
     },
     "voicelines": [
       {
-        "quote": "If I may, I want to ask you a question: You think you know justice? Here's the answer: No, you don't, you fool. Only my version of justice... is real justice.",
-        "file": "voice_mak.mp3"
+        "quote": "If I may, I want to ask you a question: You think you know justice? Here's the answer: No, you don't, you fool. Only my version of justice... is real justice."
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.028,
@@ -886,16 +850,13 @@
     },
     "voicelines": [
       {
-        "quote": "This is my contact card, if you need my help go ahead and give me a call.",
-        "file": "voice_meg.mp3"
+        "quote": "This is my contact card, if you need my help go ahead and give me a call."
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 0.989,
@@ -954,16 +915,13 @@
     },
     "voicelines": [
       {
-        "quote": "Onii-chan's friends are all good people! But I wouldn't say they're the sharpest tools in the shed, I use my brain more than all of them combined!",
-        "file": "voice_mrl.mp3"
+        "quote": "Onii-chan's friends are all good people! But I wouldn't say they're the sharpest tools in the shed, I use my brain more than all of them combined!"
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 0.61,
@@ -1022,16 +980,13 @@
     },
     "voicelines": [
       {
-        "quote": "I'm responsible for registering cargo, and actively keeping you safe. Try to get the mission briefings as concise as possible, please...",
-        "file": "voice_akx.mp3"
+        "quote": "I'm responsible for registering cargo, and actively keeping you safe. Try to get the mission briefings as concise as possible, please..."
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.09,
@@ -1081,16 +1036,13 @@
     },
     "voicelines": [
       {
-        "quote": "The moment I've been waiting for... There's not much time left until I finally graduate. I'll let you know how the military goes, I'm ready to accept my new normal.",
-        "file": "voice_rko.mp3"
+        "quote": "The moment I've been waiting for... There's not much time left until I finally graduate. I'll let you know how the military goes, I'm ready to accept my new normal."
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.05,
@@ -1137,16 +1089,13 @@
     },
     "voicelines": [
       {
-        "quote": "You think I've gotten weaker after enjoying the married life? I see, I think this is one of the first times I end up agreeing with you.",
-        "file": "voice_mea.mp3"
+        "quote": "You think I've gotten weaker after enjoying the married life? I see, I think this is one of the first times I end up agreeing with you."
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.036,
@@ -1200,16 +1149,13 @@
     },
     "voicelines": [
       {
-        "quote": "Eh..? You're considering little old me? I don't know what I did to get your attention~.",
-        "file": "voice_han.mp3"
+        "quote": "Eh..? You're considering little old me? I don't know what I did to get your attention~."
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.092,
@@ -1263,16 +1209,13 @@
     },
     "voicelines": [
       {
-        "quote": "You think us old heads can't keep up with the young bloods? Even with this old fossil of a body, it won't stop me from kicking your ass~.",
-        "file": "voice_sat.mp3"
+        "quote": "You think us old heads can't keep up with the young bloods? Even with this old fossil of a body, it won't stop me from kicking your ass~."
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.132,
@@ -1326,16 +1269,13 @@
     },
     "voicelines": [
       {
-        "quote": "Ta-dah!!~ Back by popular demand, a limited smoothie is back this year! Just don't tell my husband about the calories- Its the memories that counts!~",
-        "file": "voice_mic.mp3"
+        "quote": "Ta-dah!!~ Back by popular demand, a limited smoothie is back this year! Just don't tell my husband about the calories- Its the memories that counts!~"
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.021,
@@ -1390,16 +1330,13 @@
     },
     "voicelines": [
       {
-        "quote": "Another event? Of all times... You can wait 'till my business is finished. You either enjoy your free time or not at all.",
-        "file": "voice_mat.mp3"
+        "quote": "Another event? Of all times... You can wait 'till my business is finished. You either enjoy your free time or not at all."
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.167,
@@ -1455,16 +1392,13 @@
     },
     "voicelines": [
       {
-        "quote": "I'm gonna have to clock out late again, huh... Then that means I'm gonna get paid enough for a trip to the banquet, I bet.",
-        "file": "voice_kai.mp3"
+        "quote": "I'm gonna have to clock out late again, huh... Then that means I'm gonna get paid enough for a trip to the banquet, I bet."
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.092,
@@ -1518,16 +1452,13 @@
     },
     "voicelines": [
       {
-        "quote": "It's quite impossible, zura... For me to unwrench my heart... But for someone young like you, it isn't too late to care about your feelings!",
-        "file": "voice_min.mp3"
+        "quote": "It's quite impossible, zura... For me to unwrench my heart... But for someone young like you, it isn't too late to care about your feelings!"
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.054,
@@ -1588,16 +1519,13 @@
     },
     "voicelines": [
       {
-        "quote": "There's a lot of good folk out there die without fulfilling their true purpose... That's a fate I don't want happening to anyone else. I will continue to fulfill that dream.",
-        "file": "voice_rka.mp3"
+        "quote": "There's a lot of good folk out there die without fulfilling their true purpose... That's a fate I don't want happening to anyone else. I will continue to fulfill that dream."
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.071,
@@ -1658,16 +1586,13 @@
     },
     "voicelines": [
       {
-        "quote": "You should have seen us in our prime. I would give anything to relieve the glory days... Still, I'm not stupid enough to neglect the life of the present.",
-        "file": "voice_mei.mp3"
+        "quote": "You should have seen us in our prime. I would give anything to relieve the glory days... Still, I'm not stupid enough to neglect the life of the present."
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.04,
@@ -1717,16 +1642,13 @@
     },
     "voicelines": [
       {
-        "quote": "I thought I told you to give me a report an hour ago... Oh, and you delivered! I guess you know a thing or two about keeping a lady waiting, yeah?",
-        "file": "voice_aik.mp3"
+        "quote": "I thought I told you to give me a report an hour ago... Oh, and you delivered! I guess you know a thing or two about keeping a lady waiting, yeah?"
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.036,
@@ -1779,16 +1701,13 @@
     },
     "voicelines": [
       {
-        "quote": "I have nothing against taking orders, but I don't like fighting without knowing why I'm doing it. You've got to let me know if its something meaningful.",
-        "file": "voice_aki.mp3"
+        "quote": "I have nothing against taking orders, but I don't like fighting without knowing why I'm doing it. You've got to let me know if its something meaningful."
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.12,
@@ -1840,16 +1759,13 @@
     },
     "voicelines": [
       {
-        "quote": "I only wish the sea could be as leisurely as this a little more often... How greedy of me.",
-        "file": "voice_mir.mp3"
+        "quote": "I only wish the sea could be as leisurely as this a little more often... How greedy of me."
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.021,
@@ -1902,16 +1818,13 @@
     },
     "voicelines": [
       {
-        "quote": "Despite my discrepancy, it's quite remarkable how much the children aced their training. How nostalgic... The future is in good hands.",
-        "file": "voice_len.mp3"
+        "quote": "Despite my discrepancy, it's quite remarkable how much the children aced their training. How nostalgic... The future is in good hands."
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.128,
@@ -2009,16 +1922,13 @@
     },
     "voicelines": [
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.147,
@@ -2075,16 +1985,13 @@
     },
     "voicelines": [
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.02,
@@ -2138,16 +2045,13 @@
     },
     "voicelines": [
       {
-        "quote": "I've never been so informal before, its a novel experience, but rest assured, I will not be remiss, I will do what it takes to be a good husband.",
-        "file": "voice_col.mp3"
+        "quote": "I've never been so informal before, its a novel experience, but rest assured, I will not be remiss, I will do what it takes to be a good husband."
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.227,
@@ -2200,16 +2104,13 @@
     },
     "voicelines": [
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.02,
@@ -2273,16 +2174,13 @@
     },
     "voicelines": [
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1,
@@ -2338,16 +2236,13 @@
     },
     "voicelines": [
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1,
@@ -2409,16 +2304,13 @@
     },
     "voicelines": [
       {
-        "quote": "I'm not familiar... with the world around me that is constantly changing. Right... It just feels *too* peaceful... How long will I be scarred by the fighting?",
-        "file": "voice_xch.mp3"
+        "quote": "I'm not familiar... with the world around me that is constantly changing. Right... It just feels *too* peaceful... How long will I be scarred by the fighting?"
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.156,
@@ -2473,16 +2365,13 @@
     },
     "voicelines": [
       {
-        "quote": "This bladework of yours... Hm... Its pretty good, but you're still a slave to your emotions. Stop hesitating.",
-        "file": "voice_zer.mp3"
+        "quote": "This bladework of yours... Hm... Its pretty good, but you're still a slave to your emotions. Stop hesitating."
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.174,
@@ -2536,16 +2425,13 @@
     },
     "voicelines": [
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.147,
@@ -2589,16 +2475,13 @@
     },
     "voicelines": [
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1.122,
@@ -2641,16 +2524,13 @@
     },
     "voicelines": [
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       },
       {
-        "quote": "",
-        "file": ""
+        "quote": ""
       }
     ],
     "heightScale": 1,
