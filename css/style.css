@@ -618,6 +618,7 @@ img { max-width: 100%; display: block; }
 .index-voice-fill { height: 100%; width: 0; background: var(--accent-cyan); }
 .index-quote { margin: 0; line-height: 1.5; font-style: italic; color: var(--text-main); text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.85); }
 .index-quote[hidden] { display: none; }
+.index-quote.is-song { color: var(--accent-gold); font-style: normal; font-weight: 600; }
 .index-quote.quote-in { animation: quoteIn 0.3s ease-out; }
 @keyframes quoteIn {
   from { opacity: 0; transform: translateX(-6px); }
