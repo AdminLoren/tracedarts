@@ -20,6 +20,8 @@ COTA.audio = (function () {
   let voiceAudio = null;
   let voiceDone = null;
   let voiceActive = false;
+  let songPauseRequested = false;
+  let pausedForSong = null;
   let voiceToken = 0;
   let voiceSource = null;
   let voiceClock = null;
@@ -379,9 +381,24 @@ COTA.audio = (function () {
     return 0;
   }
 
+  // Song voice lines: pause the background music while the clip plays, then resume it.
+  function pauseMusicForSong() {
+    if (!songPauseRequested || !currentMusic || currentMusic.paused) return;
+    pausedForSong = currentMusic;
+    currentMusic.pause();
+  }
+
+  function resumeMusicAfterSong() {
+    const music = pausedForSong;
+    pausedForSong = null;
+    songPauseRequested = false;
+    if (music && music === currentMusic && !muted && music.paused) music.play().catch(() => {});
+  }
+
   function endVoice() {
     if (!voiceActive) return;
     voiceActive = false;
+    resumeMusicAfterSong();
     voiceClock = null;
     voiceToken++;
     if (voiceSource) {
@@ -423,6 +440,7 @@ COTA.audio = (function () {
       if (token === voiceToken) endVoice();
     };
     voiceClock = { ctx, start: ctx.currentTime, duration: entry.buffer.duration };
+    pauseMusicForSong();
     source.start();
   }
 
@@ -437,9 +455,14 @@ COTA.audio = (function () {
       audio.addEventListener("error", () => {
         if (token === voiceToken) endVoice();
       });
-      audio.play().catch(() => {
-        if (token === voiceToken) endVoice();
-      });
+      audio
+        .play()
+        .then(() => {
+          if (token === voiceToken) pauseMusicForSong();
+        })
+        .catch(() => {
+          if (token === voiceToken) endVoice();
+        });
     } catch (err) {
       if (token === voiceToken) endVoice();
     }
@@ -449,7 +472,7 @@ COTA.audio = (function () {
     endVoice();
   }
 
-  function playVoice(fileName, onDone) {
+  function playVoice(fileName, onDone, opts = {}) {
     stopVoice();
     if (muted || volume === 0) {
       if (onDone) onDone();
@@ -457,9 +480,10 @@ COTA.audio = (function () {
     }
     voiceActive = true;
     voiceDone = onDone || null;
+    songPauseRequested = !!opts.pauseMusic;
     const token = ++voiceToken;
     const url = `assets/audio/${fileName}`;
-    rampGain(0.25, 0.2);
+    if (!songPauseRequested) rampGain(0.25, 0.2);
     const ctx = getVoiceCtx();
     if (!ctx) {
       playVoiceElement(url, token);
