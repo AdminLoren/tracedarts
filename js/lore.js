@@ -174,6 +174,70 @@ COTA.lore = (function () {
     } catch (e) {}
   }
 
+  // ---- Voice lines (three slots per character; empty slots are disabled) ----
+  let voiceUi = 0;
+
+  function voiceLinesOf(character) {
+    const lines = Array.isArray(character.voicelines) ? character.voicelines : [];
+    return [0, 1, 2].map((i) => lines[i] || { quote: "", file: "" });
+  }
+
+  function setupVoiceLines(character) {
+    voiceUi++;
+    COTA.audio.stopVoice();
+    const lines = voiceLinesOf(character);
+    document.querySelectorAll(".index-voice-btn").forEach((btn, i) => {
+      btn.classList.remove("is-playing");
+      btn.disabled = !lines[i].file;
+    });
+    const quoteEl = document.getElementById("lore-index-quote");
+    quoteEl.hidden = true;
+    quoteEl.textContent = "";
+    document.getElementById("lore-index-voice-bar").classList.remove("is-visible");
+    document.getElementById("lore-index-voice-fill").style.width = "0%";
+    document.getElementById("lore-index-voice").hidden = !lines.some((l) => l.file);
+  }
+
+  function playVoiceLine(index) {
+    const character = allCharacters.find((c) => c.id === openCharacterId);
+    if (!character) return;
+    const line = voiceLinesOf(character)[index];
+    if (!line.file) return;
+
+    const mine = ++voiceUi;
+    const buttons = document.querySelectorAll(".index-voice-btn");
+    const bar = document.getElementById("lore-index-voice-bar");
+    const fill = document.getElementById("lore-index-voice-fill");
+    const quoteEl = document.getElementById("lore-index-quote");
+
+    buttons.forEach((btn, i) => btn.classList.toggle("is-playing", i === index));
+    quoteEl.textContent = `\u201C${line.quote}\u201D`;
+    quoteEl.hidden = !line.quote;
+    quoteEl.classList.remove("quote-in");
+    void quoteEl.offsetWidth;
+    quoteEl.classList.add("quote-in");
+    fill.style.width = "0%";
+    bar.classList.add("is-visible");
+
+    function tick() {
+      if (mine !== voiceUi) return;
+      const progress = COTA.audio.getVoiceProgress();
+      if (progress !== null) fill.style.width = `${(progress * 100).toFixed(1)}%`;
+      window.requestAnimationFrame(tick);
+    }
+    window.requestAnimationFrame(tick);
+
+    COTA.audio.playVoice(line.file, () => {
+      if (mine !== voiceUi) return;
+      voiceUi++;
+      buttons[index].classList.remove("is-playing");
+      fill.style.width = "100%";
+      window.setTimeout(() => {
+        if (!buttons[index].classList.contains("is-playing")) bar.classList.remove("is-visible");
+      }, 400);
+    });
+  }
+
   function showSelectScreen() {
     rememberProfile(null);
     window.scrollTo(0, 0);
@@ -318,13 +382,7 @@ COTA.lore = (function () {
       character.nickname && character.nickname !== "NOT REGISTERED YET"
         ? character.nickname
         : character.name;
-    const voiceRow = document.getElementById("lore-index-voice");
-    const quoteEl = document.getElementById("lore-index-quote");
-    COTA.audio.stopVoice();
-    document.getElementById("lore-index-mic-btn").classList.remove("is-playing");
-    quoteEl.hidden = true;
-    quoteEl.textContent = "";
-    voiceRow.hidden = !character.quote;
+    setupVoiceLines(character);
     document.getElementById("lore-index-bio").textContent = character.bio;
     document.getElementById("lore-index-birthdate-label").textContent = character.birthdateLabel || "Birthdate";
     document.getElementById("lore-index-birthdate").textContent = character.birthdate;
@@ -376,18 +434,8 @@ COTA.lore = (function () {
     await COTA.outfitSets.load();
     COTA.outfitSets.createSelect("select", document.getElementById("lore-select-set"), applySelectSet);
 
-    document.getElementById("lore-index-mic-btn").addEventListener("click", () => {
-      const character = allCharacters.find((c) => c.id === openCharacterId);
-      if (!character || !character.quote) return;
-      const quoteEl = document.getElementById("lore-index-quote");
-      const micBtn = document.getElementById("lore-index-mic-btn");
-      quoteEl.textContent = `\u201C${character.quote}\u201D`;
-      quoteEl.hidden = false;
-      quoteEl.classList.remove("quote-in");
-      void quoteEl.offsetWidth;
-      quoteEl.classList.add("quote-in");
-      micBtn.classList.add("is-playing");
-      COTA.audio.playVoice(`voice_${character.code}.mp3`, () => micBtn.classList.remove("is-playing"));
+    document.querySelectorAll(".index-voice-btn").forEach((btn) => {
+      btn.addEventListener("click", () => playVoiceLine(Number(btn.dataset.line)));
     });
     document.getElementById("lore-index-outfit-btn").addEventListener("click", () => {
       COTA.audio.playSfx("outfit_select.mp3");
