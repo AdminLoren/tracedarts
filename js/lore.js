@@ -182,51 +182,30 @@ COTA.lore = (function () {
     return `voice_${character.code}${index === 0 ? "" : index + 1}.mp3`;
   }
 
-  const voiceFileCache = new Map();
-
-  function voiceFileExists(fileName) {
-    if (!voiceFileCache.has(fileName)) {
-      voiceFileCache.set(
-        fileName,
-        fetch(`assets/audio/${fileName}`, { method: "HEAD" })
-          .then((res) => res.ok && /audio|octet-stream/.test(res.headers.get("content-type") || ""))
-          .catch(() => false)
-      );
-    }
-    return voiceFileCache.get(fileName);
-  }
-
   function voiceLinesOf(character) {
     const lines = Array.isArray(character.voicelines) ? character.voicelines : [];
     return [0, 1, 2].map((i) => ({
       quote: (lines[i] && lines[i].quote) || "",
+      song: (lines[i] && lines[i].song) || "",
       file: voiceFileName(character, i),
     }));
   }
 
-  // A number is only clickable when its audio file exists.
-  async function setupVoiceLines(character) {
-    const mine = ++voiceUi;
+  // All three numbers are always on. If a file is not in assets/audio yet, clicking does nothing.
+  function setupVoiceLines(character) {
+    voiceUi++;
     COTA.audio.stopVoice();
-    const buttons = document.querySelectorAll(".index-voice-btn");
-    buttons.forEach((btn) => {
+    document.querySelectorAll(".index-voice-btn").forEach((btn) => {
       btn.classList.remove("is-playing");
-      btn.disabled = true;
+      btn.disabled = false;
     });
     const quoteEl = document.getElementById("lore-index-quote");
     quoteEl.hidden = true;
     quoteEl.textContent = "";
+    quoteEl.classList.remove("is-song");
     document.getElementById("lore-index-voice-bar").classList.remove("is-visible");
     document.getElementById("lore-index-voice-fill").style.width = "0%";
-    const row = document.getElementById("lore-index-voice");
-    row.hidden = true;
-
-    const exists = await Promise.all(voiceLinesOf(character).map((l) => voiceFileExists(l.file)));
-    if (mine !== voiceUi) return;
-    buttons.forEach((btn, i) => {
-      btn.disabled = !exists[i];
-    });
-    row.hidden = !exists.some(Boolean);
+    document.getElementById("lore-index-voice").hidden = false;
   }
 
   function playVoiceLine(index) {
@@ -242,31 +221,47 @@ COTA.lore = (function () {
     const quoteEl = document.getElementById("lore-index-quote");
 
     buttons.forEach((btn, i) => btn.classList.toggle("is-playing", i === index));
-    quoteEl.textContent = `\u201C${line.quote}\u201D`;
-    quoteEl.hidden = !line.quote;
+    // A song line shows the song's name in gold, and pauses the background music while it plays.
+    quoteEl.classList.toggle("is-song", !!line.song);
+    quoteEl.textContent = line.song ? line.song : `\u201C${line.quote}\u201D`;
+    quoteEl.hidden = !(line.song || line.quote);
     quoteEl.classList.remove("quote-in");
     void quoteEl.offsetWidth;
     quoteEl.classList.add("quote-in");
     fill.style.width = "0%";
     bar.classList.add("is-visible");
 
+    let started = false;
     function tick() {
       if (mine !== voiceUi) return;
       const progress = COTA.audio.getVoiceProgress();
-      if (progress !== null) fill.style.width = `${(progress * 100).toFixed(1)}%`;
+      if (progress !== null) {
+        if (progress > 0) started = true;
+        fill.style.width = `${(progress * 100).toFixed(1)}%`;
+      }
       window.requestAnimationFrame(tick);
     }
     window.requestAnimationFrame(tick);
 
-    COTA.audio.playVoice(line.file, () => {
+    COTA.audio.playVoice(
+      line.file,
+      () => {
       if (mine !== voiceUi) return;
       voiceUi++;
       buttons[index].classList.remove("is-playing");
+      if (!started) {
+        // The audio file is missing (or sound is off): nothing played, so clear the bar.
+        fill.style.width = "0%";
+        bar.classList.remove("is-visible");
+        return;
+      }
       fill.style.width = "100%";
       window.setTimeout(() => {
         if (!buttons[index].classList.contains("is-playing")) bar.classList.remove("is-visible");
       }, 400);
-    });
+      },
+      { pauseMusic: !!line.song }
+    );
   }
 
   function showSelectScreen() {
