@@ -36,7 +36,20 @@
       "file": "bgm_fum.mp3",
       "title": "Casino Park (Sonic Heroes)"
     },
-    "quote": "So you want me to do another front flip? I guess it can't be helped, leave it to me!",
+    "voicelines": [
+      {
+        "quote": "So you want me to do another front flip? I guess it can't be helped, leave it to me!",
+        "file": "voice_fum.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "isDefault": true,
     "heightScale": 1.0,
     "feetLine": 0.982,
@@ -98,7 +111,20 @@
       "file": "bgm_ali.mp3",
       "title": "Tropical Resort Act 2 (Sonic Colors)"
     },
-    "quote": "Wow! you're really something aren't you? Hehehe~, I myself am a sight to be seen! A genius if you will, call me that from now on okay?",
+    "voicelines": [
+      {
+        "quote": "Wow! you're really something aren't you? Hehehe~, I myself am a sight to be seen! A genius if you will, call me that from now on okay?",
+        "file": "voice_ali.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.0,
     "feetLine": 0.967,
     "nameGradient": [
@@ -157,7 +183,20 @@
       "file": "bgm_vys.mp3",
       "title": "Blizzard Valley (Sonic Racing Crossworlds)"
     },
-    "quote": "You're staring too much don't you think? Hehehe~ Your hearts in a daze~.",
+    "voicelines": [
+      {
+        "quote": "You're staring too much don't you think? Hehehe~ Your hearts in a daze~.",
+        "file": "voice_vys.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.047,
     "feetLine": 0.981,
     "nameGradient": [
@@ -215,7 +254,20 @@
       "file": "bgm_riku.mp3",
       "title": "Cyber Kujacker (Rockman X4)"
     },
-    "quote": "Everyone keeps hyping me up as the prodigy of ages. Eugh... If only I can actually do something meaningful with my talents.",
+    "voicelines": [
+      {
+        "quote": "Everyone keeps hyping me up as the prodigy of ages. Eugh... If only I can actually do something meaningful with my talents.",
+        "file": "voice_riku.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.004,
     "feetLine": 0.987,
     "nameGradient": [
@@ -272,7 +324,20 @@
       "file": "bgm_emm.mp3",
       "title": "Emma's theme (LL! SIFAS)"
     },
-    "quote": "Bread crusts? That sounds delicious, I wanna get some! Come on let's go!",
+    "voicelines": [
+      {
+        "quote": "Bread crusts? That sounds delicious, I wanna get some! Come on let's go!",
+        "file": "voice_emm.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "franchiseLogo": "nijigasaki_logo.svg",
     "heightScale": 0.975,
     "feetLine": 0.989,
@@ -330,7 +395,20 @@
       "file": "bgm_kar.mp3",
       "title": "Karin's theme (LL! SIFAS)"
     },
-    "quote": "Oh? And where do you think you're looking? Fufufu~ Hey.. Maybe I don't mind one bit..",
+    "voicelines": [
+      {
+        "quote": "Oh? And where do you think you're looking? Fufufu~ Hey.. Maybe I don't mind one bit..",
+        "file": "voice_kar.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "franchiseLogo": "nijigasaki_logo.svg",
     "heightScale": 1.004,
     "feetLine": 0.99,
@@ -387,7 +465,20 @@
       "file": "bgm_fko.mp3",
       "title": "Sakura's theme (SF Alpha 2)"
     },
-    "quote": "You're flat out wrong. Of course I'm into watching anime as well. Why would you think otherwise?",
+    "voicelines": [
+      {
+        "quote": "You're flat out wrong. Of course I'm into watching anime as well. Why would you think otherwise?",
+        "file": "voice_fko.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.0,
     "feetLine": 0.98,
     "nameGradient": [
@@ -447,7 +538,20 @@
       "file": "bgm_set.mp3",
       "title": "Setsuna's theme (LL! SIFAS)"
     },
-    "quote": "You don't need to worry about me! I'm too excited to back down now!",
+    "voicelines": [
+      {
+        "quote": "You don't need to worry about me! I'm too excited to back down now!",
+        "file": "voice_set.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "franchiseLogo": "nijigasaki_logo.svg",
     "altArt": {
       "name": "Nana Nakagawa",
@@ -508,7 +612,20 @@
       "file": "bgm_shi.mp3",
       "title": "Shioriko's theme (LL! SIFAS)"
     },
-    "quote": "Please remember I'm part of the student council. If you need someone to talk to, I'll always be here.",
+    "voicelines": [
+      {
+        "quote": "Please remember I'm part of the student council. If you need someone to talk to, I'll always be here.",
+        "file": "voice_shi.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "franchiseLogo": "nijigasaki_logo.svg",
     "heightScale": 1.011,
     "feetLine": 0.985,
@@ -567,7 +684,20 @@
       "file": "bgm_rik.mp3",
       "title": "Acid Man (Rockman 11)"
     },
-    "quote": "What..? The shaking..? Does it scare you..? Don't mind it... Don't worry, it doesn't bother me at all...",
+    "voicelines": [
+      {
+        "quote": "What..? The shaking..? Does it scare you..? Don't mind it... Don't worry, it doesn't bother me at all...",
+        "file": "voice_rik.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "birthdateLabel": "Fostered Date",
     "heightScale": 1.028,
     "feetLine": 0.977,
@@ -624,7 +754,20 @@
       "file": "bgm_geo.mp3",
       "title": "Sand Hill (Sonic Adventure)"
     },
-    "quote": "What is it? Huh? You wanna know more about me? I'm not telling. I ain't giving you jack. Forget about it.",
+    "voicelines": [
+      {
+        "quote": "What is it? Huh? You wanna know more about me? I'm not telling. I ain't giving you jack. Forget about it.",
+        "file": "voice_geo.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.043,
     "feetLine": 0.984,
     "nameGradient": [
@@ -672,7 +815,20 @@
       "file": "bgm_mak.mp3",
       "title": "Metallic Madness Act 2 (Sonic Mania)"
     },
-    "quote": "If I may, I want to ask you a question: You think you know justice? Here's the answer: No, you don't, you fool. Only my version of justice... is real justice.",
+    "voicelines": [
+      {
+        "quote": "If I may, I want to ask you a question: You think you know justice? Here's the answer: No, you don't, you fool. Only my version of justice... is real justice.",
+        "file": "voice_mak.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.028,
     "feetLine": 0.966,
     "nameGradient": [
@@ -728,7 +884,20 @@
       "file": "bgm_meg.mp3",
       "title": "Rina's theme (LL! SIFAS)"
     },
-    "quote": "This is my contact card, if you need my help go ahead and give me a call.",
+    "voicelines": [
+      {
+        "quote": "This is my contact card, if you need my help go ahead and give me a call.",
+        "file": "voice_meg.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 0.989,
     "feetLine": 0.965,
     "nameGradient": [
@@ -783,7 +952,20 @@
       "file": "bgm_mrl.mp3",
       "title": "Jumping Finn Turbo Theme"
     },
-    "quote": "Onii-chan's friends are all good people! But I wouldn't say they're the sharpest tools in the shed, I use my brain more than all of them combined!",
+    "voicelines": [
+      {
+        "quote": "Onii-chan's friends are all good people! But I wouldn't say they're the sharpest tools in the shed, I use my brain more than all of them combined!",
+        "file": "voice_mrl.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 0.61,
     "pronoun": "she",
     "nameGradient": [
@@ -838,7 +1020,20 @@
       "file": "bgm_akx.mp3",
       "title": "Dark Necrobat (Rockman X5)"
     },
-    "quote": "I'm responsible for registering cargo, and actively keeping you safe. Try to get the mission briefings as concise as possible, please...",
+    "voicelines": [
+      {
+        "quote": "I'm responsible for registering cargo, and actively keeping you safe. Try to get the mission briefings as concise as possible, please...",
+        "file": "voice_akx.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.09,
     "nameAliases": [
       "Aki.EXE"
@@ -884,7 +1079,20 @@
       "file": "bgm_rko.mp3",
       "title": "Dynamo (Rockman X5)"
     },
-    "quote": "The moment I've been waiting for... There's not much time left until I finally graduate. I'll let you know how the military goes, I'm ready to accept my new normal.",
+    "voicelines": [
+      {
+        "quote": "The moment I've been waiting for... There's not much time left until I finally graduate. I'll let you know how the military goes, I'm ready to accept my new normal.",
+        "file": "voice_rko.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.05,
     "nameAliases": [
       "Riko.EXE"
@@ -927,7 +1135,20 @@
       "file": "bgm_mea.mp3",
       "title": "Maki's theme (LL! SIFAS)"
     },
-    "quote": "You think I've gotten weaker after enjoying the married life? I see, I think this is one of the first times I end up agreeing with you.",
+    "voicelines": [
+      {
+        "quote": "You think I've gotten weaker after enjoying the married life? I see, I think this is one of the first times I end up agreeing with you.",
+        "file": "voice_mea.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.036,
     "feetLine": 0.99,
     "nameGradient": [
@@ -977,7 +1198,20 @@
       "file": "bgm_han.mp3",
       "title": "Starship Mario 2 (Super Mario Galaxy 2)"
     },
-    "quote": "Eh..? You're considering little old me? I don't know what I did to get your attention~.",
+    "voicelines": [
+      {
+        "quote": "Eh..? You're considering little old me? I don't know what I did to get your attention~.",
+        "file": "voice_han.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.092,
     "feetLine": 0.994,
     "nameGradient": [
@@ -1027,7 +1261,20 @@
       "file": "bgm_sat.mp3",
       "title": "SA2 in the groove (Sonic Adventure 2)"
     },
-    "quote": "You think us old heads can't keep up with the young bloods? Even with this old fossil of a body, it won't stop me from kicking your ass~.",
+    "voicelines": [
+      {
+        "quote": "You think us old heads can't keep up with the young bloods? Even with this old fossil of a body, it won't stop me from kicking your ass~.",
+        "file": "voice_sat.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.132,
     "feetLine": 0.984,
     "nameGradient": [
@@ -1077,7 +1324,20 @@
       "file": "bgm_mic.mp3",
       "title": "Ruby's theme (LL! SIFAS)"
     },
-    "quote": "Ta-dah!!~ Back by popular demand, a limited smoothie is back this year! Just don't tell my husband about the calories- Its the memories that counts!~",
+    "voicelines": [
+      {
+        "quote": "Ta-dah!!~ Back by popular demand, a limited smoothie is back this year! Just don't tell my husband about the calories- Its the memories that counts!~",
+        "file": "voice_mic.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.021,
     "feetLine": 0.993,
     "nameGradient": [
@@ -1128,7 +1388,20 @@
       "file": "bgm_mat.mp3",
       "title": "The Doom (Shadow The Hedgehog)"
     },
-    "quote": "Another event? Of all times... You can wait 'till my business is finished. You either enjoy your free time or not at all.",
+    "voicelines": [
+      {
+        "quote": "Another event? Of all times... You can wait 'till my business is finished. You either enjoy your free time or not at all.",
+        "file": "voice_mat.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.167,
     "feetLine": 0.979,
     "nameGradient": [
@@ -1180,7 +1453,20 @@
       "file": "bgm_kai.mp3",
       "title": "Sweet Sweet Canyon (Mario Kart 8)"
     },
-    "quote": "I'm gonna have to clock out late again, huh... Then that means I'm gonna get paid enough for a trip to the banquet, I bet.",
+    "voicelines": [
+      {
+        "quote": "I'm gonna have to clock out late again, huh... Then that means I'm gonna get paid enough for a trip to the banquet, I bet.",
+        "file": "voice_kai.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.092,
     "feetLine": 0.989,
     "nameGradient": [
@@ -1230,7 +1516,20 @@
       "file": "bgm_min.mp3",
       "title": "Hanamaru's theme (LL! SIFAS)"
     },
-    "quote": "It's quite impossible, zura... For me to unwrench my heart... But for someone young like you, it isn't too late to care about your feelings!",
+    "voicelines": [
+      {
+        "quote": "It's quite impossible, zura... For me to unwrench my heart... But for someone young like you, it isn't too late to care about your feelings!",
+        "file": "voice_min.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.054,
     "feetLine": 0.975,
     "nameGradient": [
@@ -1287,7 +1586,20 @@
       "file": "bgm_rka.mp3",
       "title": "Tabloid Jargon (Sonic Mania)"
     },
-    "quote": "There's a lot of good folk out there die without fulfilling their true purpose... That's a fate I don't want happening to anyone else. I will continue to fulfill that dream.",
+    "voicelines": [
+      {
+        "quote": "There's a lot of good folk out there die without fulfilling their true purpose... That's a fate I don't want happening to anyone else. I will continue to fulfill that dream.",
+        "file": "voice_rka.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.071,
     "feetLine": 0.989,
     "nameGradient": [
@@ -1344,7 +1656,20 @@
       "file": "bgm_mei.mp3",
       "title": "Toad Harbor (Mario Kart 8)"
     },
-    "quote": "You should have seen us in our prime. I would give anything to relieve the glory days... Still, I'm not stupid enough to neglect the life of the present.",
+    "voicelines": [
+      {
+        "quote": "You should have seen us in our prime. I would give anything to relieve the glory days... Still, I'm not stupid enough to neglect the life of the present.",
+        "file": "voice_mei.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.04,
     "feetLine": 0.969,
     "nameGradient": [
@@ -1390,7 +1715,20 @@
       "file": "bgm_aik.mp3",
       "title": "Sunshine Airport (Mario Kart 8)"
     },
-    "quote": "I thought I told you to give me a report an hour ago... Oh, and you delivered! I guess you know a thing or two about keeping a lady waiting, yeah?",
+    "voicelines": [
+      {
+        "quote": "I thought I told you to give me a report an hour ago... Oh, and you delivered! I guess you know a thing or two about keeping a lady waiting, yeah?",
+        "file": "voice_aik.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.036,
     "feetLine": 0.983,
     "nameGradient": [
@@ -1439,7 +1777,20 @@
       "file": "bgm_aki.mp3",
       "title": "Storm Fukuroul (Rockman X4)"
     },
-    "quote": "I have nothing against taking orders, but I don't like fighting without knowing why I'm doing it. You've got to let me know if its something meaningful.",
+    "voicelines": [
+      {
+        "quote": "I have nothing against taking orders, but I don't like fighting without knowing why I'm doing it. You've got to let me know if its something meaningful.",
+        "file": "voice_aki.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.12,
     "feetLine": 0.999,
     "nameGradient": [
@@ -1487,7 +1838,20 @@
       "file": "bgm_mir.mp3",
       "title": "Lake Lamode (Mario Kart World)"
     },
-    "quote": "I only wish the sea could be as leisurely as this a little more often... How greedy of me.",
+    "voicelines": [
+      {
+        "quote": "I only wish the sea could be as leisurely as this a little more often... How greedy of me.",
+        "file": "voice_mir.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.021,
     "feetLine": 0.981,
     "nameGradient": [
@@ -1536,7 +1900,20 @@
       "file": "bgm_len.mp3",
       "title": "Cool Edge - Night (Sonic Unleashed)"
     },
-    "quote": "Despite my discrepancy, it's quite remarkable how much the children aced their training. How nostalgic... The future is in good hands.",
+    "voicelines": [
+      {
+        "quote": "Despite my discrepancy, it's quite remarkable how much the children aced their training. How nostalgic... The future is in good hands.",
+        "file": "voice_len.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.128,
     "feetLine": 0.992,
     "nameGradient": [
@@ -1630,7 +2007,20 @@
       "file": "bgm_sor.mp3",
       "title": "Vancouver Velocity (Mario Kart Tour)"
     },
-    "quote": "NOT REGISTERED YET",
+    "voicelines": [
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.147,
     "nameAliases": [
       "Sora"
@@ -1683,7 +2073,20 @@
       "file": "bgm_aya.mp3",
       "title": "Aquarium Park -Area- (Sonic Colors)"
     },
-    "quote": "NOT REGISTERED YET",
+    "voicelines": [
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.02,
     "nameAliases": [
       "Ayaka"
@@ -1733,7 +2136,20 @@
       "file": "bgm_col.mp3",
       "title": "Be Somewhere -KokiRemix- (Rockman.EXE Stream)"
     },
-    "quote": "I've never been so informal before, its a novel experience, but rest assured, I will not be remiss, I will do what it takes to be a good husband.",
+    "voicelines": [
+      {
+        "quote": "I've never been so informal before, its a novel experience, but rest assured, I will not be remiss, I will do what it takes to be a good husband.",
+        "file": "voice_col.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.227,
     "nameAliases": [
       "Colonel.EXE"
@@ -1782,7 +2198,20 @@
       "file": "bgm_irx.mp3",
       "title": "Break The Storm -KokiRemixV2- (Rockman.EXE 6)"
     },
-    "quote": "NOT REGISTERED YET",
+    "voicelines": [
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.02,
     "nameAliases": [
       "Iris.EXE"
@@ -1842,7 +2271,20 @@
       "file": "bgm_mri.mp3",
       "title": "Mari's theme (LL! SIFAS)"
     },
-    "quote": "NOT REGISTERED YET",
+    "voicelines": [
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1,
     "nameAliases": [
       "Mari"
@@ -1894,7 +2336,20 @@
       "file": "bgm_dia.mp3",
       "title": "Dia's theme (LL! SIFAS)"
     },
-    "quote": "NOT REGISTERED YET",
+    "voicelines": [
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1,
     "nameAliases": [
       "Dia"
@@ -1952,7 +2407,20 @@
       "file": "bgm_xch.mp3",
       "title": "Sky Lagoon -X- (Rockman X4)"
     },
-    "quote": "I'm not familiar... with the world around me that is constantly changing. Right... It just feels *too* peaceful... How long will I be scarred by the fighting?",
+    "voicelines": [
+      {
+        "quote": "I'm not familiar... with the world around me that is constantly changing. Right... It just feels *too* peaceful... How long will I be scarred by the fighting?",
+        "file": "voice_xch.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.156,
     "nameAliases": [
       "X"
@@ -2003,7 +2471,20 @@
       "file": "bgm_zer.mp3",
       "title": "Sky Lagoon -Zero- (Rockman X4)"
     },
-    "quote": "This bladework of yours... Hm... Its pretty good, but you're still a slave to your emotions. Stop hesitating.",
+    "voicelines": [
+      {
+        "quote": "This bladework of yours... Hm... Its pretty good, but you're still a slave to your emotions. Stop hesitating.",
+        "file": "voice_zer.mp3"
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.174,
     "nameAliases": [
       "Zero"
@@ -2053,7 +2534,20 @@
       "file": "bgm_axl.mp3",
       "title": "A Naughty Boy (Rockman X7)"
     },
-    "quote": "NOT REGISTERED YET",
+    "voicelines": [
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.147,
     "nameAliases": [
       "Axl"
@@ -2093,7 +2587,20 @@
       "file": "bgm_aly.mp3",
       "title": "Opening Stage -X- (Rockman X5)"
     },
-    "quote": "NOT REGISTERED YET",
+    "voicelines": [
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1.122,
     "nameAliases": [
       "Alia"
@@ -2132,7 +2639,20 @@
       "file": "bgm_iri.mp3",
       "title": "Iris (Rockman X4)"
     },
-    "quote": "NOT REGISTERED YET",
+    "voicelines": [
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      },
+      {
+        "quote": "",
+        "file": ""
+      }
+    ],
     "heightScale": 1,
     "nameAliases": [
       "Iris"
