@@ -183,7 +183,9 @@ COTA.audio = (function () {
         "loadedmetadata",
         () => {
           if (!(startAt > 0)) {
-            resolve();
+            // Wait until the browser has enough of the song buffered to play it without stalling.
+            if (audio.readyState >= 4) resolve();
+            else audio.addEventListener("canplaythrough", resolve, { once: true });
             return;
           }
           audio.addEventListener("seeked", resolve, { once: true });
@@ -201,6 +203,11 @@ COTA.audio = (function () {
     const audio = prepared.audio;
     prepared = null;
     return audio;
+  }
+
+  // Seconds into the song that is playing right now (null if no song is actually playing).
+  function getMusicTime() {
+    return currentMusic && !currentMusic.paused ? currentMusic.currentTime : null;
   }
 
   function playMusic(fileName, title, opts = {}) {
@@ -513,5 +520,5 @@ COTA.audio = (function () {
     document.addEventListener("touchstart", resumeOnFirstInteraction);
   }
 
-  return { init, prepareMusic, playMusic, stopMusic, isPlaying, dipMusic, fadeOutMusic, playSfx, playVoice, stopVoice, getVoiceProgress, toggleMute, setVolume, getVolume };
+  return { init, prepareMusic, getMusicTime, playMusic, stopMusic, isPlaying, dipMusic, fadeOutMusic, playSfx, playVoice, stopVoice, getVoiceProgress, toggleMute, setVolume, getVolume };
 })();
