@@ -20,15 +20,15 @@
     "abilities": [
       {
         "name": "Glaciate Barrier",
-        "desc": "His bloodline allows him to create barriers at will"
+        "desc": "His bloodline allows him to create barriers at will for protection, aggression and platforming"
       },
       {
         "name": "Naginatajutsu",
-        "desc": "Trained to wield his signature naginata like a butter knife"
+        "desc": "Trained to wield his signature middle-weight naginata like a butter knife"
       },
       {
-        "name": "Acrobatics",
-        "desc": "Possesses extraordinary agility and body coordination for parkour and tricky maneuvers"
+        "name": "Acrobat",
+        "desc": "Possesses extraordinary agility, body coordination and vestibular tolerance for parkour and can execute tricky offensive maneuvers with his weapon to overwhelm opponents"
       }
     ],
     "color": "#FFFFFF",
