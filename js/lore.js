@@ -177,25 +177,56 @@ COTA.lore = (function () {
   // ---- Voice lines (three slots per character; empty slots are disabled) ----
   let voiceUi = 0;
 
-  function voiceLinesOf(character) {
-    const lines = Array.isArray(character.voicelines) ? character.voicelines : [];
-    return [0, 1, 2].map((i) => lines[i] || { quote: "", file: "" });
+  // File names follow one rule: voice_fum.mp3, voice_fum2.mp3, voice_fum3.mp3 (in assets/audio).
+  function voiceFileName(character, index) {
+    return `voice_${character.code}${index === 0 ? "" : index + 1}.mp3`;
   }
 
-  function setupVoiceLines(character) {
-    voiceUi++;
+  const voiceFileCache = new Map();
+
+  function voiceFileExists(fileName) {
+    if (!voiceFileCache.has(fileName)) {
+      voiceFileCache.set(
+        fileName,
+        fetch(`assets/audio/${fileName}`, { method: "HEAD" })
+          .then((res) => res.ok && /audio|octet-stream/.test(res.headers.get("content-type") || ""))
+          .catch(() => false)
+      );
+    }
+    return voiceFileCache.get(fileName);
+  }
+
+  function voiceLinesOf(character) {
+    const lines = Array.isArray(character.voicelines) ? character.voicelines : [];
+    return [0, 1, 2].map((i) => ({
+      quote: (lines[i] && lines[i].quote) || "",
+      file: voiceFileName(character, i),
+    }));
+  }
+
+  // A number is only clickable when its audio file exists.
+  async function setupVoiceLines(character) {
+    const mine = ++voiceUi;
     COTA.audio.stopVoice();
-    const lines = voiceLinesOf(character);
-    document.querySelectorAll(".index-voice-btn").forEach((btn, i) => {
+    const buttons = document.querySelectorAll(".index-voice-btn");
+    buttons.forEach((btn) => {
       btn.classList.remove("is-playing");
-      btn.disabled = !lines[i].file;
+      btn.disabled = true;
     });
     const quoteEl = document.getElementById("lore-index-quote");
     quoteEl.hidden = true;
     quoteEl.textContent = "";
     document.getElementById("lore-index-voice-bar").classList.remove("is-visible");
     document.getElementById("lore-index-voice-fill").style.width = "0%";
-    document.getElementById("lore-index-voice").hidden = !lines.some((l) => l.file);
+    const row = document.getElementById("lore-index-voice");
+    row.hidden = true;
+
+    const exists = await Promise.all(voiceLinesOf(character).map((l) => voiceFileExists(l.file)));
+    if (mine !== voiceUi) return;
+    buttons.forEach((btn, i) => {
+      btn.disabled = !exists[i];
+    });
+    row.hidden = !exists.some(Boolean);
   }
 
   function playVoiceLine(index) {
