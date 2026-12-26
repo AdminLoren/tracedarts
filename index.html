@@ -183,9 +183,17 @@
             <img id="lore-index-graffiti-name" class="index-graffiti-name" src="" alt="" />
             <p id="lore-index-fullname" class="index-fullname"></p>
             <div id="lore-index-voice" class="index-voice" hidden>
-              <button id="lore-index-mic-btn" class="index-mic-btn" type="button" aria-label="Play voice line" title="Play voice line">
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2z"/></svg>
-              </button>
+              <div class="index-voice-buttons">
+                <span class="index-voice-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2z"/></svg>
+                </span>
+                <button type="button" class="index-voice-btn" data-line="0" aria-label="Play voice line 1">1</button>
+                <button type="button" class="index-voice-btn" data-line="1" aria-label="Play voice line 2">2</button>
+                <button type="button" class="index-voice-btn" data-line="2" aria-label="Play voice line 3">3</button>
+              </div>
+              <div id="lore-index-voice-bar" class="index-voice-bar">
+                <div id="lore-index-voice-fill" class="index-voice-fill"></div>
+              </div>
               <p id="lore-index-quote" class="index-quote" aria-live="polite" hidden></p>
             </div>
             <p id="lore-index-bio" class="index-bio"></p>
@@ -407,13 +415,29 @@
         All other trademarks and copyrighted works belong to their respective owners.
       </p>
 
-      <p class="footer-credits">
-        Music &amp; media credits:
-        <span>SEGA</span> (Sonic series) &middot;
-        <span>Nintendo</span> (Mario Kart, Super Mario Galaxy 2) &middot;
-        <span>Capcom</span> (Mega Man, Street Fighter) &middot;
-        <span>Love Live!</span> (School Idol Festival ALL STARS, Nijigasaki)
-      </p>
+      <div class="footer-credits-block">
+        <p class="footer-credits-title">Characters from other franchises</p>
+        <ul class="footer-credits-list">
+          <li><strong>Love Live! Nijigasaki High School Idol Club</strong> &mdash; Emma Verde, Karin Asaka, Setsuna Yuki, Shioriko Mifune</li>
+          <li><strong>Love Live! Sunshine!! (Aqours)</strong> &mdash; Mari Ohara, Dia Kurosawa</li>
+          <li><strong>Mega Man X / Rockman X (Capcom)</strong> &mdash; X, Zero, Axl, Alia, Iris</li>
+          <li><strong>Mega Man Battle Network / Rockman.EXE (Capcom)</strong> &mdash; Colonel.EXE, Iris.EXE</li>
+          <li><strong>Kyoukai no Kanata (Kyoto Animation)</strong> &mdash; featured on Ayaka&rsquo;s profile</li>
+        </ul>
+        <p class="footer-credits-title">Music credits</p>
+        <ul class="footer-credits-list">
+          <li><strong>SEGA</strong> &mdash; Sonic Heroes, Sonic Adventure, Sonic Adventure 2, Shadow the Hedgehog, Sonic Unleashed, Sonic Colors, Sonic Generations, Sonic Mania, Sonic Mega Collection, Sonic Racing CrossWorlds</li>
+          <li><strong>Nintendo</strong> &mdash; Mario Kart: Double Dash!!, Mario Kart 8, Mario Kart Tour, Mario Kart World, Super Mario Galaxy, Super Mario Galaxy 2, Bowser&rsquo;s Fury, Super Mario Bros. Wonder, Mario Party 9, Mario Sports Mix, Paper Mario: Sticker Star</li>
+          <li><strong>Capcom</strong> &mdash; Rockman X4, X5 and X7, Rockman 11, Rockman.EXE (games and anime), Street Fighter Alpha 2. The Rockman.EXE remix tracks are arrangements by KokiRemix.</li>
+          <li><strong>Love Live!</strong> &mdash; Love Live! School Idol Festival ALL STARS (character, bond and menu themes) and Love Live! (Night of Sadness)</li>
+          <li><strong>LEVEL-5</strong> &mdash; Yo-kai Watch, Yo-kai Watch Blasters, Yo-kai Watch 4</li>
+          <li><strong>Playrix</strong> &mdash; Fishdom H2O</li>
+        </ul>
+        <p class="footer-note">
+          All music, characters and franchise names listed above belong to their respective owners and are used here
+          with admiration, with no ownership claimed. No endorsement by any of them is implied.
+        </p>
+      </div>
     </div>
   </footer>
 
