@@ -22,6 +22,7 @@ COTA.audio = (function () {
   let voiceActive = false;
   let voiceToken = 0;
   let voiceSource = null;
+  let voiceClock = null;
   let voiceCtx = null;
   const voiceBuffers = new Map();
 
@@ -170,6 +171,38 @@ COTA.audio = (function () {
     }, 40);
   }
 
+  let prepared = null;
+
+  // Loads a track and seeks it to startAt so it can begin playing on the exact frame we want.
+  function prepareMusic(fileName, startAt) {
+    const audio = new Audio(`assets/audio/${fileName}`);
+    audio.preload = "auto";
+    const ready = new Promise((resolve) => {
+      audio.addEventListener("error", resolve, { once: true });
+      audio.addEventListener(
+        "loadedmetadata",
+        () => {
+          if (!(startAt > 0)) {
+            resolve();
+            return;
+          }
+          audio.addEventListener("seeked", resolve, { once: true });
+          audio.currentTime = startAt;
+        },
+        { once: true }
+      );
+    });
+    prepared = { fileName, audio };
+    return ready;
+  }
+
+  function takePrepared(fileName) {
+    if (!prepared || prepared.fileName !== fileName) return null;
+    const audio = prepared.audio;
+    prepared = null;
+    return audio;
+  }
+
   function playMusic(fileName, title, opts = {}) {
     currentMusicTitle = title || fileName;
     const previousGain = musicGain;
@@ -191,7 +224,7 @@ COTA.audio = (function () {
       return;
     }
     try {
-      const audio = new Audio(`assets/audio/${fileName}`);
+      const audio = (opts.usePrepared && takePrepared(fileName)) || new Audio(`assets/audio/${fileName}`);
       const loops = opts.loop !== false;
       audio.loop = loops;
       if (!loops) {
@@ -327,9 +360,22 @@ COTA.audio = (function () {
       });
   }
 
+  // 0 to 1 while a voice clip plays (0 while it is still loading), null when nothing is playing.
+  function getVoiceProgress() {
+    if (!voiceActive) return null;
+    if (voiceClock) {
+      return Math.min(1, Math.max(0, (voiceClock.ctx.currentTime - voiceClock.start) / voiceClock.duration));
+    }
+    if (voiceAudio && voiceAudio.duration > 0) {
+      return Math.min(1, voiceAudio.currentTime / voiceAudio.duration);
+    }
+    return 0;
+  }
+
   function endVoice() {
     if (!voiceActive) return;
     voiceActive = false;
+    voiceClock = null;
     voiceToken++;
     if (voiceSource) {
       const source = voiceSource;
@@ -369,6 +415,7 @@ COTA.audio = (function () {
     source.onended = () => {
       if (token === voiceToken) endVoice();
     };
+    voiceClock = { ctx, start: ctx.currentTime, duration: entry.buffer.duration };
     source.start();
   }
 
@@ -466,5 +513,5 @@ COTA.audio = (function () {
     document.addEventListener("touchstart", resumeOnFirstInteraction);
   }
 
-  return { init, playMusic, stopMusic, isPlaying, dipMusic, fadeOutMusic, playSfx, playVoice, stopVoice, toggleMute, setVolume, getVolume };
+  return { init, prepareMusic, playMusic, stopMusic, isPlaying, dipMusic, fadeOutMusic, playSfx, playVoice, stopVoice, getVoiceProgress, toggleMute, setVolume, getVolume };
 })();
