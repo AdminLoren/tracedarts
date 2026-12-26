@@ -33,6 +33,7 @@ COTA.app = (function () {
     }
   }
 
+  // After a refresh: go straight back to the screen the visitor was on, with no home intro.
   function startOnTab(tabName) {
     if (tabName === "home") return;
     document.querySelectorAll(".tab-panel").forEach((panel) => {
@@ -65,7 +66,10 @@ COTA.app = (function () {
   function onIntroSkip() {
     if (!introActive) return;
     skipRequested = true;
-    if (ready) showHeaderNow();
+    if (ready) {
+      showHeaderNow();
+      if (startHomeIntro) startHomeIntro();
+    }
   }
 
   function listenForIntroSkip() {
@@ -81,11 +85,14 @@ COTA.app = (function () {
     });
   }
 
+  // The song always plays from its very start. The opening animation waits until the song has
+  // played "lead" seconds, so that everything reveals itself exactly at MUSIC_REVEAL_POSITION.
+  let startHomeIntro = null;
 
   function homeMusicPlan() {
     const rest = COTA.home.restDelaySeconds();
     const reveal = COTA.home.MUSIC_REVEAL_POSITION;
-    return { startAt: Math.max(0, reveal - rest), delayMs: Math.max(0, (rest - reveal) * 1000) };
+    return { lead: Math.max(0, reveal - rest), delayMs: Math.max(0, (rest - reveal) * 1000) };
   }
 
   function goToTab(tabName, opts = {}) {
@@ -195,7 +202,7 @@ COTA.app = (function () {
     track(waitFor(videoLoaded(document.querySelector(".home-lore-bg")), 8000));
     track(waitFor(imageLoaded("assets/images/home_bg.png"), 8000));
     if (savedTab() === "home") {
-      track(waitFor(COTA.audio.prepareMusic(HOME_MUSIC, homeMusicPlan().startAt), 15000));
+      track(waitFor(COTA.audio.prepareMusic(HOME_MUSIC, 0), 15000));
     }
 
     const dataPromise = Promise.all([COTA.data.getCharacters(), COTA.data.getRelationships()]);
@@ -238,16 +245,42 @@ COTA.app = (function () {
     }
     window.setTimeout(() => {
       const plan = homeMusicPlan();
+      let introStarted = false;
+      startHomeIntro = () => {
+        if (introStarted) return;
+        introStarted = true;
+        COTA.home.play(() => {
+          stopListeningForIntroSkip();
+          showHeaderNow();
+        });
+      };
+
       window.setTimeout(() => {
         COTA.audio.playMusic(HOME_MUSIC, HOME_MUSIC_TITLE, { usePrepared: true });
+        if (plan.lead <= 0 || skipRequested) {
+          startHomeIntro();
+          return;
+        }
+        // Let the song play on its own, and start the opening when it reaches the right second.
+        const startedAt = performance.now();
+        const wait = window.setInterval(() => {
+          if (introStarted) {
+            window.clearInterval(wait);
+            return;
+          }
+          const songTime = COTA.audio.getMusicTime();
+          const waited = (performance.now() - startedAt) / 1000;
+          const songReady = songTime !== null && songTime >= plan.lead;
+          const songNotPlaying = waited > 1.2 && (songTime === null || songTime < 0.2);
+          if (songReady || songNotPlaying) {
+            window.clearInterval(wait);
+            startHomeIntro();
+          }
+        }, 16);
       }, plan.delayMs);
-      COTA.home.play(() => {
-        stopListeningForIntroSkip();
-        showHeaderNow();
-      });
     }, 700);
 
-
+    // Safety net: if the Home intro somehow never started, start it.
     window.setTimeout(() => {
       const panel = document.getElementById("tab-home");
       if (currentTab === "home" && !panel.classList.contains("home-play")) {
@@ -257,7 +290,7 @@ COTA.app = (function () {
         });
         COTA.audio.playMusic(HOME_MUSIC, HOME_MUSIC_TITLE);
       }
-    }, 2500);
+    }, (homeMusicPlan().lead + 4) * 1000);
   }
 
   function init() {
