@@ -57,6 +57,20 @@ COTA.app = (function () {
     }
   }
 
+  function showInspiredScreen() {
+    const screen = document.getElementById("inspired-screen");
+    if (screen) screen.hidden = false;
+  }
+
+  function hideInspiredScreen() {
+    const screen = document.getElementById("inspired-screen");
+    if (!screen || screen.hidden) return;
+    screen.classList.add("is-leaving");
+    window.setTimeout(() => {
+      screen.hidden = true;
+    }, 700);
+  }
+
   function showHeaderNow() {
     const header = document.getElementById("site-header");
     header.classList.add("header-pop");
@@ -201,29 +215,25 @@ COTA.app = (function () {
     track(waitFor(document.fonts ? document.fonts.ready : null, 8000));
     track(waitFor(videoLoaded(document.querySelector(".home-lore-bg")), 8000));
     track(waitFor(imageLoaded("assets/images/home_bg.png"), 8000));
-    if (savedTab() === "home") {
-      track(waitFor(COTA.audio.prepareMusic(HOME_MUSIC, 0), 15000));
-    }
+    // The song buffers while we load, but loading never waits for it.
+    if (savedTab() === "home") COTA.audio.prepareMusic(HOME_MUSIC, 0);
 
     const dataPromise = Promise.all([COTA.data.getCharacters(), COTA.data.getRelationships()]);
     track(waitFor(dataPromise, 15000));
 
-    let characters = [];
-    try {
-      characters = await COTA.data.getCharacters();
-    } catch (err) {
-      characters = [];
-    }
-
-    characters.forEach((c) => {
-      track(waitFor(imageLoaded(`assets/images/boxart_${c.code}.png`), 10000));
-      if (!c.comingSoon) {
-        track(waitFor(imageLoaded(`assets/images/render_${c.code}.png`), 10000));
-        track(waitFor(imageLoaded(`assets/images/graffiti_${c.code}.png`), 10000));
-      }
-    });
-
+    // Only what the home screen needs is waited for. The rest loads quietly in the background.
     await waitFor(Promise.all(pending), 25000);
+
+    try {
+      const characters = await COTA.data.getCharacters();
+      characters.forEach((c) => {
+        imageLoaded(`assets/images/boxart_${c.code}.png`);
+        if (!c.comingSoon) {
+          imageLoaded(`assets/images/render_${c.code}.png`);
+          imageLoaded(`assets/images/graffiti_${c.code}.png`);
+        }
+      });
+    } catch (err) {}
   }
 
   function finishLoading() {
@@ -243,12 +253,14 @@ COTA.app = (function () {
       window.setTimeout(() => startOnTab(startTab), 300);
       return;
     }
+    if (!skipRequested) showInspiredScreen();
     window.setTimeout(() => {
       const plan = homeMusicPlan();
       let introStarted = false;
       startHomeIntro = () => {
         if (introStarted) return;
         introStarted = true;
+        hideInspiredScreen();
         COTA.home.play(() => {
           stopListeningForIntroSkip();
           showHeaderNow();
@@ -263,26 +275,32 @@ COTA.app = (function () {
         }
         // Let the song play on its own, and start the opening when it reaches the right second.
         const startedAt = performance.now();
+        let songStartedAt = null;
         const wait = window.setInterval(() => {
           if (introStarted) {
             window.clearInterval(wait);
             return;
           }
+          const now = performance.now();
           const songTime = COTA.audio.getMusicTime();
-          const waited = (performance.now() - startedAt) / 1000;
+          if (songTime !== null && songStartedAt === null) songStartedAt = now;
           const songReady = songTime !== null && songTime >= plan.lead;
-          const songNotPlaying = waited > 1.2 && (songTime === null || songTime < 0.2);
-          if (songReady || songNotPlaying) {
+          // Sound blocked, or the song never started: do not leave people waiting.
+          const songBlocked = songStartedAt === null && (now - startedAt) / 1000 >= plan.lead + 1;
+          // The song started but is stuttering: do not wait forever.
+          const songStalled = songStartedAt !== null && (now - songStartedAt) / 1000 >= plan.lead + 1.5;
+          if (songReady || songBlocked || songStalled) {
             window.clearInterval(wait);
             startHomeIntro();
           }
         }, 16);
       }, plan.delayMs);
-    }, 700);
+    }, 100);
 
     // Safety net: if the Home intro somehow never started, start it.
     window.setTimeout(() => {
       const panel = document.getElementById("tab-home");
+      hideInspiredScreen();
       if (currentTab === "home" && !panel.classList.contains("home-play")) {
         COTA.home.play(() => {
           stopListeningForIntroSkip();
