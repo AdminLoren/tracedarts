@@ -57,13 +57,13 @@ COTA.app = (function () {
     }
   }
 
-  function showInspiredScreen() {
-    const screen = document.getElementById("inspired-screen");
+  function showPresentsScreen() {
+    const screen = document.getElementById("presents-screen");
     if (screen) screen.hidden = false;
   }
 
-  function hideInspiredScreen() {
-    const screen = document.getElementById("inspired-screen");
+  function hidePresentsScreen() {
+    const screen = document.getElementById("presents-screen");
     if (!screen || screen.hidden) return;
     screen.classList.add("is-leaving");
     window.setTimeout(() => {
@@ -253,14 +253,14 @@ COTA.app = (function () {
       window.setTimeout(() => startOnTab(startTab), 300);
       return;
     }
-    if (!skipRequested) showInspiredScreen();
+    if (!skipRequested) showPresentsScreen();
     window.setTimeout(() => {
       const plan = homeMusicPlan();
       let introStarted = false;
       startHomeIntro = () => {
         if (introStarted) return;
         introStarted = true;
-        hideInspiredScreen();
+        hidePresentsScreen();
         COTA.home.play(() => {
           stopListeningForIntroSkip();
           showHeaderNow();
@@ -300,7 +300,7 @@ COTA.app = (function () {
     // Safety net: if the Home intro somehow never started, start it.
     window.setTimeout(() => {
       const panel = document.getElementById("tab-home");
-      hideInspiredScreen();
+      hidePresentsScreen();
       if (currentTab === "home" && !panel.classList.contains("home-play")) {
         COTA.home.play(() => {
           stopListeningForIntroSkip();
